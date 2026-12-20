@@ -1,0 +1,312 @@
+{
+  "stage_px": [
+    1280,
+    720
+  ],
+  "resampling": "nearest",
+  "scenes": {
+    "warehouse_investigation": {
+      "preview": "07_previews/warehouse_investigation.png",
+      "layers_back_to_front": [
+        {
+          "asset": "02_scenes/scene_warehouse.png",
+          "left_px": 0,
+          "top_px": 0
+        },
+        {
+          "asset": "03_props/prop_locked_door.png",
+          "source_crop_px": [
+            64,
+            6,
+            355,
+            634
+          ],
+          "left_px": 534,
+          "top_px": 202,
+          "width_px": 152,
+          "height_px": 328
+        },
+        {
+          "asset": "03_props/prop_old_note.png",
+          "source_crop_px": [
+            6,
+            157,
+            454,
+            554
+          ],
+          "left_px": 411,
+          "top_px": 545,
+          "width_px": 79,
+          "height_px": 70
+        },
+        {
+          "asset": "03_props/prop_device_fragment.png",
+          "source_crop_px": [
+            6,
+            45,
+            474,
+            354
+          ],
+          "left_px": 711,
+          "top_px": 543,
+          "width_px": 88,
+          "height_px": 58
+        },
+        {
+          "asset": "01_characters/char_protagonist_idle.png",
+          "source_crop_px": [
+            147,
+            6,
+            373,
+            794
+          ],
+          "left_px": 221,
+          "top_px": 320,
+          "width_px": 102,
+          "height_px": 355
+        }
+      ]
+    },
+    "street_encounter": {
+      "preview": "07_previews/street_encounter.png",
+      "layers_back_to_front": [
+        {
+          "asset": "02_scenes/scene_store_exterior_night.png",
+          "left_px": 0,
+          "top_px": 0
+        },
+        {
+          "asset": "01_characters/char_cat_sleeping.png",
+          "source_crop_px": [
+            6,
+            88,
+            354,
+            294
+          ],
+          "left_px": 371,
+          "top_px": 516,
+          "width_px": 61,
+          "height_px": 36
+        },
+        {
+          "asset": "01_characters/char_blackcoat.png",
+          "source_crop_px": [
+            124,
+            6,
+            336,
+            794
+          ],
+          "left_px": 1007,
+          "top_px": 331,
+          "width_px": 58,
+          "height_px": 216
+        },
+        {
+          "asset": "01_characters/char_protagonist_idle.png",
+          "source_crop_px": [
+            147,
+            6,
+            373,
+            794
+          ],
+          "left_px": 491,
+          "top_px": 381,
+          "width_px": 83,
+          "height_px": 289
+        }
+      ]
+    },
+    "basement_finale": {
+      "preview": "07_previews/basement_finale.png",
+      "layers_back_to_front": [
+        {
+          "asset": "02_scenes/scene_basement_device.png",
+          "left_px": 0,
+          "top_px": 0
+        },
+        {
+          "asset": "03_props/prop_device_core.png",
+          "source_crop_px": [
+            116,
+            6,
+            403,
+            614
+          ],
+          "left_px": 598,
+          "top_px": 267,
+          "width_px": 137,
+          "height_px": 290
+        },
+        {
+          "asset": "01_characters/char_scholar_distorted.png",
+          "source_crop_px": [
+            205,
+            6,
+            553,
+            914
+          ],
+          "left_px": 815,
+          "top_px": 236,
+          "width_px": 150,
+          "height_px": 392
+        },
+        {
+          "asset": "01_characters/char_protagonist_idle.png",
+          "source_crop_px": [
+            147,
+            6,
+            373,
+            794
+          ],
+          "left_px": 359,
+          "top_px": 353,
+          "width_px": 93,
+          "height_px": 325
+        }
+      ]
+    },
+    "fog_bad_ending": {
+      "preview": "07_previews/fog_bad_ending.png",
+      "layers_back_to_front": [
+        {
+          "asset": "02_scenes/scene_fog_world.png",
+          "left_px": 0,
+          "top_px": 0
+        },
+        {
+          "asset": "01_characters/char_cat_sleeping.png",
+          "source_crop_px": [
+            6,
+            88,
+            354,
+            294
+          ],
+          "left_px": 380,
+          "top_px": 529,
+          "width_px": 54,
+          "height_px": 32
+        },
+        {
+          "asset": "01_characters/char_protagonist_back_fog.png",
+          "source_crop_px": [
+            149,
+            6,
+            370,
+            794
+          ],
+          "left_px": 685,
+          "top_px": 353,
+          "width_px": 90,
+          "height_px": 321
+        }
+      ]
+    },
+    "store_dialogue": {
+      "preview": "07_previews/store_dialogue.png",
+      "layers_back_to_front": [
+        {
+          "asset": "02_scenes/scene_store_interior.png",
+          "left_px": 0,
+          "top_px": 0
+        },
+        {
+          "asset": "01_characters/char_protagonist_idle.png",
+          "source_crop_px": [
+            147,
+            6,
+            373,
+            794
+          ],
+          "left_px": 414,
+          "top_px": 292,
+          "width_px": 109,
+          "height_px": 379
+        },
+        {
+          "asset": "01_characters/char_aning_smile.png",
+          "source_crop_px": [
+            163,
+            6,
+            336,
+            794
+          ],
+          "left_px": 943,
+          "top_px": 220,
+          "width_px": 79,
+          "height_px": 362
+        },
+        {
+          "asset": "02_scenes/store_counter_foreground.png",
+          "left_px": 0,
+          "top_px": 0
+        }
+      ]
+    },
+    "vhs_anomaly": {
+      "preview": "07_previews/vhs_anomaly.png",
+      "layers_back_to_front": [
+        {
+          "asset": "02_scenes/scene_vlog_store_day.png",
+          "left_px": 0,
+          "top_px": 0
+        },
+        {
+          "asset": "01_characters/char_cat_sleeping.png",
+          "source_crop_px": [
+            6,
+            88,
+            354,
+            294
+          ],
+          "left_px": 371,
+          "top_px": 514,
+          "width_px": 57,
+          "height_px": 34
+        },
+        {
+          "asset": "01_characters/char_scholar_normal.png",
+          "source_crop_px": [
+            146,
+            6,
+            373,
+            794
+          ],
+          "left_px": 515,
+          "top_px": 365,
+          "width_px": 66,
+          "height_px": 228
+        },
+        {
+          "asset": "01_characters/char_shadow_entity.png",
+          "source_crop_px": [
+            97,
+            6,
+            382,
+            794
+          ],
+          "left_px": 775,
+          "top_px": 227,
+          "width_px": 129,
+          "height_px": 356
+        }
+      ],
+      "strip_offsets_y_height_dx": [
+        [
+          112,
+          16,
+          8
+        ],
+        [
+          346,
+          28,
+          -29
+        ],
+        [
+          481,
+          12,
+          17
+        ]
+      ]
+    }
+  }
+}

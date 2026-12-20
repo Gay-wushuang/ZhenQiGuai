@@ -42,7 +42,16 @@
     "expected_size": "520×800",
     "expected_alpha": "是",
     "notes": "沿用原01，只补持灯手臂。光束交给An控制，避免光照跟人物粘在一起。",
-    "status": "pending_image",
+    "status": "approved_base",
+    "path": "art/01_characters/char_protagonist_flashlight.png",
+    "width": 520,
+    "height": 800,
+    "alpha_range": [
+      0,
+      254
+    ],
+    "source": "reference-based image model",
+    "qa": "dimension, Alpha when required, and visual contact sheet checked",
     "references": [
       "原01"
     ]
@@ -551,7 +560,16 @@
     "expected_size": "440×520",
     "expected_alpha": "是",
     "notes": "依据原08和原11做旧照，An加相纸框。辅助解释血缘，不强制新增计数。",
-    "status": "pending_image",
+    "status": "approved_base",
+    "path": "art/03_props/prop_photo_father_son.png",
+    "width": 440,
+    "height": 520,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source": "reference-based image model",
+    "qa": "dimension, Alpha when required, and visual contact sheet checked",
     "references": [
       "原11",
       "原08"
@@ -669,8 +687,7 @@
     "qa": "dimension, Alpha when required, and visual contact sheet checked",
     "references": [
       "原01",
-      "原18",
-      "原13"
+      "原18"
     ]
   },
   {
