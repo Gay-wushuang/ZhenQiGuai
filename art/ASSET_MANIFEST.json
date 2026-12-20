@@ -16,7 +16,8 @@
       254
     ],
     "source": "art/00_style_guide/char_protagonist_idle.png",
-    "qa": "dimensions and channel verified"
+    "qa": "dimensions and channel verified",
+    "references": []
   },
   {
     "id": "原02",
@@ -27,7 +28,11 @@
     "expected_alpha": "是",
     "notes": "复用原01，换眉眼和嘴型即可表现看完录像后的不安。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [
+      "原01"
+    ],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "原03",
@@ -37,7 +42,10 @@
     "expected_size": "520×800",
     "expected_alpha": "是",
     "notes": "沿用原01，只补持灯手臂。光束交给An控制，避免光照跟人物粘在一起。",
-    "status": "pending_image"
+    "status": "pending_image",
+    "references": [
+      "原01"
+    ]
   },
   {
     "id": "原04",
@@ -47,7 +55,19 @@
     "expected_size": "520×800",
     "expected_alpha": "是",
     "notes": "肩线留出套衣空间，坏结局拿衣前后保持同一机位。",
-    "status": "pending_image"
+    "status": "approved_png",
+    "path": "art/01_characters/char_protagonist_back_fog.png",
+    "width": 520,
+    "height": 800,
+    "alpha_range": [
+      0,
+      254
+    ],
+    "source": "reference-based image model",
+    "qa": "dimension, Alpha when required, and visual contact sheet checked",
+    "references": [
+      "原01"
+    ]
   },
   {
     "id": "原05",
@@ -66,7 +86,8 @@
       254
     ],
     "source": "art/00_style_guide/char_aning_smile.png",
-    "qa": "dimensions and channel verified"
+    "qa": "dimensions and channel verified",
+    "references": []
   },
   {
     "id": "原06",
@@ -77,7 +98,11 @@
     "expected_alpha": "是",
     "notes": "复制原05的眼睛和嘴部图层，移开视线，让玩家看出她在回避家事。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [
+      "原05"
+    ],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "原07",
@@ -88,7 +113,11 @@
     "expected_alpha": "是",
     "notes": "真结局复用原05，换眉眼回应店长恢复，省去整身重画。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [
+      "原05"
+    ],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "原08",
@@ -98,7 +127,20 @@
     "expected_size": "520×800",
     "expected_alpha": "是",
     "notes": "AI画疲惫基准，An将眼、嘴、身体分层，接触装置时切回正常。",
-    "status": "pending_image"
+    "status": "approved_base",
+    "path": "art/01_characters/char_chenyu_normal.png",
+    "width": 520,
+    "height": 800,
+    "alpha_range": [
+      0,
+      254
+    ],
+    "source": "reference-based image model",
+    "qa": "dimension, Alpha when required, and visual contact sheet checked",
+    "references": [
+      "原01",
+      "原05"
+    ]
   },
   {
     "id": "原09",
@@ -109,7 +151,11 @@
     "expected_alpha": "是",
     "notes": "沿用原08，关机后去掉疲惫阴影，离开装置仍保持清醒。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [
+      "原08"
+    ],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "原10",
@@ -120,7 +166,11 @@
     "expected_alpha": "是",
     "notes": "在原08上缩瞳、错开嘴型、调整肤色。配合重复台词，避免画成反派。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [
+      "原08"
+    ],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "原11",
@@ -130,7 +180,20 @@
     "expected_size": "520×800",
     "expected_alpha": "是",
     "notes": "眼镜和衣领作为终局辨认依据，体现录像前段的亲切感。",
-    "status": "pending_image"
+    "status": "approved_png",
+    "path": "art/01_characters/char_scholar_normal.png",
+    "width": 520,
+    "height": 800,
+    "alpha_range": [
+      0,
+      254
+    ],
+    "source": "reference-based image model",
+    "qa": "dimension, Alpha when required, and visual contact sheet checked",
+    "references": [
+      "原01",
+      "原05"
+    ]
   },
   {
     "id": "原12",
@@ -140,7 +203,19 @@
     "expected_size": "760×920",
     "expected_alpha": "是",
     "notes": "去掉摘面具和阴险笑容。保留碎眼镜与衣领，拉长手臂，表现事故受害者。",
-    "status": "pending_image"
+    "status": "approved_png",
+    "path": "art/01_characters/char_scholar_distorted.png",
+    "width": 760,
+    "height": 920,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source": "reference-based image model",
+    "qa": "dimension, Alpha when required, and visual contact sheet checked",
+    "references": [
+      "原11"
+    ]
   },
   {
     "id": "原13",
@@ -150,7 +225,20 @@
     "expected_size": "460×800",
     "expected_alpha": "是",
     "notes": "遮脸，保留常人比例。只让外套呼应坏结局，不能用面孔证实身份。",
-    "status": "pending_image"
+    "status": "approved_png",
+    "path": "art/01_characters/char_blackcoat.png",
+    "width": 460,
+    "height": 800,
+    "alpha_range": [
+      0,
+      254
+    ],
+    "source": "reference-based image model",
+    "qa": "dimension, Alpha when required, and visual contact sheet checked",
+    "references": [
+      "原01",
+      "原18"
+    ]
   },
   {
     "id": "原14",
@@ -160,7 +248,20 @@
     "expected_size": "360×300",
     "expected_alpha": "是",
     "notes": "录像、现实店门口和普通结局复用同一只猫，固定条纹与睡姿。",
-    "status": "pending_image"
+    "status": "approved_png",
+    "path": "art/01_characters/char_cat_sleeping.png",
+    "width": 360,
+    "height": 300,
+    "alpha_range": [
+      0,
+      254
+    ],
+    "source": "reference-based image model",
+    "qa": "dimension, Alpha when required, and visual contact sheet checked",
+    "references": [
+      "原01",
+      "原18"
+    ]
   },
   {
     "id": "原15",
@@ -170,7 +271,19 @@
     "expected_size": "360×380",
     "expected_alpha": "是",
     "notes": "参考原14生成抬头姿态，An对齐落脚点并切换嘴型，仅在真结局叫醒。",
-    "status": "pending_image"
+    "status": "approved_base",
+    "path": "art/01_characters/char_cat_awake.png",
+    "width": 360,
+    "height": 380,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "source": "reference-based image model",
+    "qa": "dimension, Alpha when required, and visual contact sheet checked; align feet and head pivot in Animate",
+    "references": [
+      "原14"
+    ]
   },
   {
     "id": "原16",
@@ -180,7 +293,19 @@
     "expected_size": "480×800",
     "expected_alpha": "是",
     "notes": "参考原12的长臂比例，隐藏五官，和原13的普通人形区分开。",
-    "status": "pending_image"
+    "status": "approved_png",
+    "path": "art/01_characters/char_shadow_entity.png",
+    "width": 480,
+    "height": 800,
+    "alpha_range": [
+      0,
+      254
+    ],
+    "source": "reference-based image model",
+    "qa": "dimension, Alpha when required, and visual contact sheet checked",
+    "references": [
+      "原11"
+    ]
   },
   {
     "id": "原17",
@@ -190,7 +315,16 @@
     "expected_size": "1280×720",
     "expected_alpha": "否",
     "notes": "留出猫与陈父的位置，记录门框、路牌坐标，给原18作同机位参考。",
-    "status": "pending_image"
+    "status": "approved_png",
+    "path": "art/02_scenes/scene_vlog_store_day.png",
+    "width": 1280,
+    "height": 720,
+    "alpha_range": null,
+    "source": "reference-based image model",
+    "qa": "dimension, Alpha when required, and visual contact sheet checked",
+    "references": [
+      "原18"
+    ]
   },
   {
     "id": "原18",
@@ -206,7 +340,8 @@
     "height": 720,
     "alpha_range": null,
     "source": "art/00_style_guide/scene_store_exterior_night.png",
-    "qa": "dimensions and channel verified"
+    "qa": "dimensions and channel verified",
+    "references": []
   },
   {
     "id": "原19",
@@ -222,7 +357,8 @@
     "height": 720,
     "alpha_range": null,
     "source": "art/00_style_guide/scene_store_interior.png",
-    "qa": "dimensions and channel verified"
+    "qa": "dimensions and channel verified",
+    "references": []
   },
   {
     "id": "原20",
@@ -232,7 +368,16 @@
     "expected_size": "1280×720",
     "expected_alpha": "否",
     "notes": "AI画空门洞和固定货架，An另放门、锁、笔记和残件，拾取后能清空。",
-    "status": "pending_image"
+    "status": "approved_base",
+    "path": "art/02_scenes/scene_warehouse.png",
+    "width": 1280,
+    "height": 720,
+    "alpha_range": null,
+    "source": "reference-based image model",
+    "qa": "dimension, Alpha when required, and visual contact sheet checked",
+    "references": [
+      "原19"
+    ]
   },
   {
     "id": "原21",
@@ -242,7 +387,16 @@
     "expected_size": "1280×720",
     "expected_alpha": "否",
     "notes": "选定树和路牌作为固定参照，留出可识别的街角供日常录像取景。",
-    "status": "pending_image"
+    "status": "approved_png",
+    "path": "art/02_scenes/scene_river_vlog.png",
+    "width": 1280,
+    "height": 720,
+    "alpha_range": null,
+    "source": "reference-based image model",
+    "qa": "dimension, Alpha when required, and visual contact sheet checked",
+    "references": [
+      "原18"
+    ]
   },
   {
     "id": "原22",
@@ -252,7 +406,17 @@
     "expected_size": "1280×720",
     "expected_alpha": "否",
     "notes": "沿用原21机位，改树冠和沿岸建筑，保留树根位置，支持年代比对。",
-    "status": "pending_image"
+    "status": "approved_png",
+    "path": "art/02_scenes/scene_river_now.png",
+    "width": 1280,
+    "height": 720,
+    "alpha_range": null,
+    "source": "reference-based image model",
+    "qa": "dimension, Alpha when required, and visual contact sheet checked",
+    "references": [
+      "原21",
+      "原18"
+    ]
   },
   {
     "id": "原23",
@@ -262,7 +426,16 @@
     "expected_size": "1280×720",
     "expected_alpha": "否",
     "notes": "AI画管线、地面与设备安装位，An叠加原36，关机不必更换背景。",
-    "status": "pending_image"
+    "status": "approved_base",
+    "path": "art/02_scenes/scene_basement_device.png",
+    "width": 1280,
+    "height": 720,
+    "alpha_range": null,
+    "source": "reference-based image model",
+    "qa": "dimension, Alpha when required, and visual contact sheet checked",
+    "references": [
+      "原19"
+    ]
   },
   {
     "id": "原24",
@@ -273,7 +446,12 @@
     "expected_alpha": "否",
     "notes": "复用原23和原36，熄灭指示灯并停下波形，避免机位跳变。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [
+      "原23",
+      "原36"
+    ],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "原25",
@@ -283,7 +461,16 @@
     "expected_size": "1280×720",
     "expected_alpha": "否",
     "notes": "参考原18绘制空街，保留远处店招。An叠雾、橘猫和可取下的外套。",
-    "status": "pending_image"
+    "status": "approved_base",
+    "path": "art/02_scenes/scene_fog_world.png",
+    "width": 1280,
+    "height": 720,
+    "alpha_range": null,
+    "source": "reference-based image model",
+    "qa": "dimension, Alpha when required, and visual contact sheet checked",
+    "references": [
+      "原18"
+    ]
   },
   {
     "id": "原26",
@@ -293,7 +480,17 @@
     "expected_size": "1280×720",
     "expected_alpha": "否",
     "notes": "预留抽屉、录像窗口和墙面区域，首幕与普通结局用同一房间。",
-    "status": "pending_image"
+    "status": "approved_base",
+    "path": "art/02_scenes/scene_home_desk.png",
+    "width": 1280,
+    "height": 720,
+    "alpha_range": null,
+    "source": "reference-based image model",
+    "qa": "dimension, Alpha when required, and visual contact sheet checked",
+    "references": [
+      "原19",
+      "原18"
+    ]
   },
   {
     "id": "原27",
@@ -304,7 +501,11 @@
     "expected_alpha": "否",
     "notes": "用原26墙面放大，加图钉和空槽。按已收集线索填充，避免提前剧透。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [
+      "原26"
+    ],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "原28",
@@ -315,7 +516,9 @@
     "expected_alpha": "是",
     "notes": "An绘制双卷轴和空白贴纸，拾取、播放和放回抽屉共用一个元件。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "原29",
@@ -325,7 +528,20 @@
     "expected_size": "460×560",
     "expected_alpha": "是",
     "notes": "AI画封面，An单独排内页，研究记录可修改且能放大阅读。",
-    "status": "pending_image"
+    "status": "approved_base",
+    "path": "art/03_props/prop_old_note.png",
+    "width": 460,
+    "height": 560,
+    "alpha_range": [
+      0,
+      254
+    ],
+    "source": "reference-based image model",
+    "qa": "dimension, Alpha when required, and visual contact sheet checked",
+    "references": [
+      "原11",
+      "原19"
+    ]
   },
   {
     "id": "原30",
@@ -335,7 +551,11 @@
     "expected_size": "440×520",
     "expected_alpha": "是",
     "notes": "依据原08和原11做旧照，An加相纸框。辅助解释血缘，不强制新增计数。",
-    "status": "pending_image"
+    "status": "pending_image",
+    "references": [
+      "原11",
+      "原08"
+    ]
   },
   {
     "id": "原31",
@@ -345,7 +565,8 @@
     "expected_size": "520×360",
     "expected_alpha": "是",
     "notes": "若只听见杂音，先用音效。确定要点击收音机时再补图。",
-    "status": "deferred"
+    "status": "deferred",
+    "references": []
   },
   {
     "id": "原32",
@@ -355,7 +576,8 @@
     "expected_size": "460×320",
     "expected_alpha": "是",
     "notes": "剧本只需拾取和播放磁带，没有拍摄任务，取消独立出图。",
-    "status": "deferred"
+    "status": "deferred",
+    "references": []
   },
   {
     "id": "原33",
@@ -366,7 +588,11 @@
     "expected_alpha": "是",
     "notes": "复用原03持灯手臂中的灯体，暂不设置额外拾取步骤。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [
+      "原03"
+    ],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "原34",
@@ -376,7 +602,8 @@
     "expected_size": "300×210",
     "expected_alpha": "是",
     "notes": "剧本按线索解锁。若确定有取钥匙任务，再用An绘制并指定藏点。",
-    "status": "deferred"
+    "status": "deferred",
+    "references": []
   },
   {
     "id": "原35",
@@ -386,7 +613,19 @@
     "expected_size": "420×640",
     "expected_alpha": "是",
     "notes": "AI生成无锁门扇，An对齐原20门洞并另挂锁，第三幕可打开。",
-    "status": "pending_image"
+    "status": "approved_base",
+    "path": "art/03_props/prop_locked_door.png",
+    "width": 420,
+    "height": 640,
+    "alpha_range": [
+      0,
+      254
+    ],
+    "source": "reference-based image model",
+    "qa": "dimension, Alpha when required, and visual contact sheet checked",
+    "references": [
+      "原19"
+    ]
   },
   {
     "id": "原36",
@@ -396,7 +635,19 @@
     "expected_size": "520×620",
     "expected_alpha": "是",
     "notes": "AI画静态机身和断环接口，An叠加开关与灯光，便于显示运转和停机。",
-    "status": "pending_image"
+    "status": "approved_base",
+    "path": "art/03_props/prop_device_core.png",
+    "width": 520,
+    "height": 620,
+    "alpha_range": [
+      0,
+      254
+    ],
+    "source": "reference-based image model",
+    "qa": "dimension, Alpha when required, and visual contact sheet checked; interface edge requires clipping/alignment in Animate",
+    "references": [
+      "原19"
+    ]
   },
   {
     "id": "原37",
@@ -406,7 +657,21 @@
     "expected_size": "400×600",
     "expected_alpha": "是",
     "notes": "参考原13款式单独绘制。取下时隐藏衣物，切至雾中背影，保留身份悬念。",
-    "status": "pending_image"
+    "status": "approved_base",
+    "path": "art/03_props/prop_black_coat.png",
+    "width": 400,
+    "height": 600,
+    "alpha_range": [
+      0,
+      254
+    ],
+    "source": "reference-based image model",
+    "qa": "dimension, Alpha when required, and visual contact sheet checked",
+    "references": [
+      "原01",
+      "原18",
+      "原13"
+    ]
   },
   {
     "id": "原38",
@@ -416,8 +681,18 @@
     "expected_size": "960×540",
     "expected_alpha": "否",
     "notes": "建议前4帧正常，第5帧开始异常。平移干净底图即可，避免多画一帧。",
-    "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "status": "assembled_reference",
+    "path": "art/04_vhs/vhs_frame_005.png",
+    "references": [
+      "原17",
+      "原11",
+      "原14",
+      "原16"
+    ],
+    "width": 960,
+    "height": 540,
+    "alpha_range": null,
+    "qa": "preview composition checked; implement timeline in Animate"
   },
   {
     "id": "原39",
@@ -427,8 +702,18 @@
     "expected_size": "960×540",
     "expected_alpha": "否",
     "notes": "用遮罩横移窄条，保留店招和猫作参照，让玩家看出同一段录像。",
-    "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "status": "assembled_reference",
+    "path": "art/04_vhs/vhs_frame_009.png",
+    "references": [
+      "原17",
+      "原11",
+      "原14",
+      "原16"
+    ],
+    "width": 960,
+    "height": 540,
+    "alpha_range": null,
+    "qa": "preview composition checked; implement timeline in Animate"
   },
   {
     "id": "原40",
@@ -438,8 +723,18 @@
     "expected_size": "960×540",
     "expected_alpha": "否",
     "notes": "从原16只露出肢体，不提前展示完整比例。",
-    "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "status": "assembled_reference",
+    "path": "art/04_vhs/vhs_frame_012.png",
+    "references": [
+      "原17",
+      "原11",
+      "原14",
+      "原16"
+    ],
+    "width": 960,
+    "height": 540,
+    "alpha_range": null,
+    "qa": "preview composition checked; implement timeline in Animate"
   },
   {
     "id": "原41",
@@ -449,8 +744,18 @@
     "expected_size": "960×540",
     "expected_alpha": "否",
     "notes": "在同机位显示原16全身，保留门框作身高参照。帧号由An显示。",
-    "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "status": "assembled_reference",
+    "path": "art/04_vhs/vhs_frame_014.png",
+    "references": [
+      "原17",
+      "原11",
+      "原14",
+      "原16"
+    ],
+    "width": 960,
+    "height": 540,
+    "alpha_range": null,
+    "qa": "preview composition checked; implement timeline in Animate"
   },
   {
     "id": "原42",
@@ -460,7 +765,8 @@
     "expected_size": "1600×2180",
     "expected_alpha": "否",
     "notes": "用已完成的单图在An排版供组内核对，不单独生图或导入游戏。",
-    "status": "deferred"
+    "status": "deferred",
+    "references": []
   },
   {
     "id": "原43",
@@ -470,7 +776,8 @@
     "expected_size": "1600×2180",
     "expected_alpha": "否",
     "notes": "用已完成的单图在An排版供组内核对，不单独生图或导入游戏。",
-    "status": "deferred"
+    "status": "deferred",
+    "references": []
   },
   {
     "id": "原44",
@@ -480,7 +787,8 @@
     "expected_size": "1600×1520",
     "expected_alpha": "否",
     "notes": "用已完成的单图在An排版供组内核对，不单独生图或导入游戏。",
-    "status": "deferred"
+    "status": "deferred",
+    "references": []
   },
   {
     "id": "原45",
@@ -490,7 +798,8 @@
     "expected_size": "1600×1140",
     "expected_alpha": "否",
     "notes": "用已完成的单图在An排版供组内核对，不单独生图或导入游戏。",
-    "status": "deferred"
+    "status": "deferred",
+    "references": []
   },
   {
     "id": "原46",
@@ -500,7 +809,8 @@
     "expected_size": "1600×1140",
     "expected_alpha": "否",
     "notes": "用已完成的单图在An排版供组内核对，不单独生图或导入游戏。",
-    "status": "deferred"
+    "status": "deferred",
+    "references": []
   },
   {
     "id": "原47",
@@ -510,7 +820,8 @@
     "expected_size": "1600×1140",
     "expected_alpha": "否",
     "notes": "用已完成的单图在An排版供组内核对，不单独生图或导入游戏。",
-    "status": "deferred"
+    "status": "deferred",
+    "references": []
   },
   {
     "id": "原48",
@@ -520,7 +831,8 @@
     "expected_size": "1888×1420",
     "expected_alpha": "否",
     "notes": "用已完成的单图在An排版供组内核对，不单独生图或导入游戏。",
-    "status": "deferred"
+    "status": "deferred",
+    "references": []
   },
   {
     "id": "新01",
@@ -530,7 +842,8 @@
     "expected_size": "按舞台适配",
     "expected_alpha": "元件",
     "notes": "仅在采用可移动主角时拆分原01四肢做循环，固定机位可跳过。",
-    "status": "deferred"
+    "status": "deferred",
+    "references": []
   },
   {
     "id": "新02",
@@ -541,7 +854,9 @@
     "expected_alpha": "元件",
     "notes": "用原01的手臂做补间，取录像带、操作装置和取衣共用。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新03",
@@ -552,7 +867,12 @@
     "expected_alpha": "元件",
     "notes": "将原37贴合原04肩线，取衣后切黑再显背影，不写明身份。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [
+      "原04",
+      "原37"
+    ],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新04",
@@ -562,7 +882,8 @@
     "expected_size": "460×800",
     "expected_alpha": "是",
     "notes": "仅跟踪镜头确需背面时补画，否则用原13远景淡出。",
-    "status": "deferred"
+    "status": "deferred",
+    "references": []
   },
   {
     "id": "新05",
@@ -573,7 +894,11 @@
     "expected_alpha": "元件",
     "notes": "原12加分块遮罩逐渐消散，表现关机解除扭曲。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [
+      "原12"
+    ],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新06",
@@ -583,7 +908,8 @@
     "expected_size": "1280×720",
     "expected_alpha": "否",
     "notes": "若河边已能完成警告对白，省去后巷。增设独立跟踪段时再绘。",
-    "status": "deferred"
+    "status": "deferred",
+    "references": []
   },
   {
     "id": "新07",
@@ -594,7 +920,12 @@
     "expected_alpha": "元件",
     "notes": "原20门洞内加暗阶并淡出到原23，避免突然跳景。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [
+      "原20",
+      "原23"
+    ],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新08",
@@ -605,7 +936,11 @@
     "expected_alpha": "元件",
     "notes": "放大原36局部，叠加可点击控件。符号与笔记一致，便于按顺序关闭。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [
+      "原36"
+    ],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新09",
@@ -616,7 +951,12 @@
     "expected_alpha": "元件",
     "notes": "复用原26桌面和原28，用遮罩将磁带推入抽屉，完成普通结局。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [
+      "原26",
+      "原28"
+    ],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新10",
@@ -627,7 +967,12 @@
     "expected_alpha": "元件",
     "notes": "放大原25店门区域，叠原37。没有特写时可直接在街景取衣。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [
+      "原25",
+      "原37"
+    ],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新11",
@@ -637,7 +982,19 @@
     "expected_size": "480×360",
     "expected_alpha": "是",
     "notes": "与原36缺口一致。在仓库发现后能对应地下室装置。",
-    "status": "pending_image"
+    "status": "approved_png",
+    "path": "art/03_props/prop_device_fragment.png",
+    "width": 480,
+    "height": 360,
+    "alpha_range": [
+      0,
+      254
+    ],
+    "source": "reference-based image model",
+    "qa": "dimension, Alpha when required, and visual contact sheet checked; interface edge requires clipping/alignment in Animate",
+    "references": [
+      "原19"
+    ]
   },
   {
     "id": "新12",
@@ -648,7 +1005,9 @@
     "expected_alpha": "元件",
     "notes": "用与控制面板一致的符号和连线绘制，玩家可据此推断操作顺序。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新13",
@@ -659,7 +1018,9 @@
     "expected_alpha": "元件",
     "notes": "选一种控件做默认、按下、禁用三态，复制实例即可完成顺序谜题。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新14",
@@ -670,7 +1031,9 @@
     "expected_alpha": "元件",
     "notes": "做亮、灭、闪烁并配合形状变化，为操作正误提供可见反馈。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新15",
@@ -681,7 +1044,12 @@
     "expected_alpha": "元件",
     "notes": "沿门轴压缩原35并露出原20门洞，第三幕才启用通行热区。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [
+      "原20",
+      "原35"
+    ],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新16",
@@ -692,7 +1060,9 @@
     "expected_alpha": "元件",
     "notes": "独立锁梁开合，前期点击提示锁住，解锁后移除锁和链条。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新17",
@@ -703,7 +1073,9 @@
     "expected_alpha": "元件",
     "notes": "以动态文本分段排版，说明时空延伸与父子关系，后期可直接校字。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新18",
@@ -713,7 +1085,8 @@
     "expected_size": "按舞台适配",
     "expected_alpha": "元件",
     "notes": "若需要实体播放动作，用An画插槽，常规播放可直接打开播放器。",
-    "status": "deferred"
+    "status": "deferred",
+    "references": []
   },
   {
     "id": "新19",
@@ -724,7 +1097,12 @@
     "expected_alpha": "元件",
     "notes": "裁取原21与原22相同坐标放上线索墙，避免重画导致锚点偏移。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [
+      "原21",
+      "原22"
+    ],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新20",
@@ -735,7 +1113,9 @@
     "expected_alpha": "元件",
     "notes": "用矩形画箱体与封条，移动后露出旧货。仅装饰时可并入背景。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新21",
@@ -746,7 +1126,14 @@
     "expected_alpha": "元件",
     "notes": "合成原17、原11和原14，另取原21穿插。开头和真结局复用干净版本。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [
+      "原17",
+      "原11",
+      "原14",
+      "原21"
+    ],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新22",
@@ -757,7 +1144,9 @@
     "expected_alpha": "元件",
     "notes": "建议001至004正常，006至008加噪点和残影，010至011闪断，013遮挡，另四帧按原38至41。真结局关闭异常层。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新23",
@@ -768,7 +1157,9 @@
     "expected_alpha": "元件",
     "notes": "用可改文字与通用按钮，片名确定后替换，复用开始按钮做重玩。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新24",
@@ -779,7 +1170,9 @@
     "expected_alpha": "元件",
     "notes": "区分旁白和说话者，给阿宁回避、陈屿重复台词留两行以上。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新25",
@@ -790,7 +1183,9 @@
     "expected_alpha": "元件",
     "notes": "按问题切换回答与线索状态，避免把分支和结局条件写死在图片上。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新26",
@@ -801,7 +1196,9 @@
     "expected_alpha": "元件",
     "notes": "可打开、关闭和放大，关闭后恢复场景点击，避免长期遮挡。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新27",
@@ -812,7 +1209,9 @@
     "expected_alpha": "元件",
     "notes": "播放、暂停、上帧、下帧共用一组按钮，首尾禁用越界操作。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新28",
@@ -823,7 +1222,9 @@
     "expected_alpha": "元件",
     "notes": "拖动定位到整数帧，暂停时可逐帧回看。帧号与播放位置保持一致。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新29",
@@ -834,7 +1235,9 @@
     "expected_alpha": "元件",
     "notes": "复用道具缩略图，只显示已获得内容，计数阈值留给程序处理。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新30",
@@ -845,7 +1248,9 @@
     "expected_alpha": "元件",
     "notes": "笔记和照片共用阅读窗，打开时屏蔽底层点击，关闭后回到原场景。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新31",
@@ -856,7 +1261,9 @@
     "expected_alpha": "元件",
     "notes": "不同场景复用，确保从河边、仓库、线索墙都能返回。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新32",
@@ -867,7 +1274,9 @@
     "expected_alpha": "元件",
     "notes": "给可点击物添加热区和悬停手形，拾取后停用，避免重复计数。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新33",
@@ -878,7 +1287,9 @@
     "expected_alpha": "元件",
     "notes": "首次获得时短暂出现，避免玩家漏掉阿宁的口头线索。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新34",
@@ -889,7 +1300,9 @@
     "expected_alpha": "元件",
     "notes": "仅在可操作时启动，停机成功立即停止，超时触发坏结局。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新35",
@@ -900,7 +1313,9 @@
     "expected_alpha": "元件",
     "notes": "按已收集内容显示关联。每晚总结与第三幕校验共用。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新36",
@@ -910,7 +1325,8 @@
     "expected_size": "按舞台适配",
     "expected_alpha": "元件",
     "notes": "布局待定。若启用，左右等比显示相同机位。否则全屏切换。",
-    "status": "deferred"
+    "status": "deferred",
+    "references": []
   },
   {
     "id": "新37",
@@ -921,7 +1337,9 @@
     "expected_alpha": "元件",
     "notes": "用重复细线与随机亮点遮罩覆盖录像，真结局统一隐藏。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新38",
@@ -932,7 +1350,9 @@
     "expected_alpha": "元件",
     "notes": "用窄条遮罩错位并叠偏色副本，录像和终局吞入共用。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新39",
@@ -943,7 +1363,9 @@
     "expected_alpha": "元件",
     "notes": "调整独立亮层透明度，只在异常段短暂出现，保留调查可读性。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新40",
@@ -954,7 +1376,9 @@
     "expected_alpha": "元件",
     "notes": "在原03灯口绑定渐变光锥，避免照亮整个地下室。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新41",
@@ -965,7 +1389,9 @@
     "expected_alpha": "元件",
     "notes": "两层低透明度渐变缓慢移动，让店招、猫和黑衣仍能辨认。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新42",
@@ -976,7 +1402,9 @@
     "expected_alpha": "元件",
     "notes": "波形循环播放，按正确顺序关机后停止，和原24状态同步。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新43",
@@ -987,7 +1415,9 @@
     "expected_alpha": "元件",
     "notes": "复用错位条带和缩放遮罩，限时失败或操作错误后切到原25。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [],
+    "qa": "implementation brief prepared"
   },
   {
     "id": "新44",
@@ -998,6 +1428,8 @@
     "expected_alpha": "元件",
     "notes": "叠全屏黑色矩形做淡入淡出，取下外套时配合杂音切黑。",
     "status": "animate_handoff",
-    "path": "art/ANIMATE_HANDOFF.md"
+    "path": "art/ANIMATE_HANDOFF.md",
+    "references": [],
+    "qa": "implementation brief prepared"
   }
 ]
