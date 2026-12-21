@@ -1,0 +1,21 @@
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="开关" itemID="4f3c0001-00000078" lastModified="1765000000">
+  <timeline>
+    <DOMTimeline name="开关">
+      <layers>
+        <DOMLayer name="素材帧" color="#4FFF4F" current="true" isSelected="true" autoNamed="false">
+          <frames>
+            <DOMFrame index="0" duration="1" keyMode="9728">
+              <elements>
+      <DOMBitmapInstance libraryItemName="道具_开关.png">
+        <matrix>
+          <Matrix a="1" b="0" c="0" d="1" tx="0" ty="0"/>
+        </matrix>
+      </DOMBitmapInstance>
+              </elements>
+            </DOMFrame>
+          </frames>
+        </DOMLayer>
+      </layers>
+    </DOMTimeline>
+  </timeline>
+</DOMSymbolItem>

@@ -1,0 +1,35 @@
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="仓库铁门" itemID="4f3c0001-00000092" lastModified="1765000000">
+  <timeline>
+    <DOMTimeline name="仓库铁门">
+      <layers>
+        <DOMLayer name="状态帧" color="#4FFF4F" current="true" isSelected="true" autoNamed="false">
+          <frames>
+          <DOMFrame index="0" duration="1" keyMode="9728" name="锁住" labelType="name">
+            <Actionscript>
+              <script name="动作代码层" type="actionscript3"><![CDATA[
+stop();
+              ]]></script>
+            </Actionscript>
+            <elements>
+      <DOMBitmapInstance libraryItemName="道具_铁门锁住.png">
+        <matrix>
+          <Matrix a="1" b="0" c="0" d="1" tx="0" ty="40"/>
+        </matrix>
+      </DOMBitmapInstance>
+            </elements>
+          </DOMFrame>
+          <DOMFrame index="1" duration="1" keyMode="9728" name="打开" labelType="name">
+            <elements>
+      <DOMBitmapInstance libraryItemName="道具_铁门打开.png">
+        <matrix>
+          <Matrix a="1" b="0" c="0" d="1" tx="0" ty="0"/>
+        </matrix>
+      </DOMBitmapInstance>
+            </elements>
+          </DOMFrame>
+          </frames>
+        </DOMLayer>
+      </layers>
+    </DOMTimeline>
+  </timeline>
+</DOMSymbolItem>
