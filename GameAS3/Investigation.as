@@ -8,6 +8,11 @@ package {
     import flash.media.SoundChannel;
 
     public class Investigation extends StageView {
+        private var book:SaveBook;
+        private var slot:int;
+        private var intent:String;
+        private var notice:String="";
+        private var saveStatus:TextField;
         private var room:String="title";
         private var page:String="";
         private var hint:String="";
@@ -64,6 +69,7 @@ package {
             stage.align="";
             stage.addEventListener(KeyboardEvent.KEY_DOWN,keyDown);
             addEventListener(Event.ENTER_FRAME,tick);
+            book=new SaveBook(RECORDS,flushResult);
             reset();
         }
         private function reset():void {
@@ -111,7 +117,8 @@ package {
         }
         private function keyDown(e:KeyboardEvent):void {
             if (busy) return;
-            if (e.keyCode==27 && targets.close) act("close");
+            if (e.keyCode==83 && targets.slots && !e.ctrlKey && !e.altKey) act("slots");
+            else if (e.keyCode==27 && targets.close) act("close");
             else if (!page && room=="video") {
                 if (e.keyCode==32) act("play");
                 if (e.keyCode==37) act("prev");
@@ -132,6 +139,7 @@ package {
                 if (frameNo==14) {
                     playing=false;
                     frameNo=5;
+                    checkpoint();
                     hint="刚才有什么闪过去了。暂停后逐帧查看，直接点画面里可疑的地方。";
                 } else frameNo++;
                 nextFrameTime=now+(frameNo<=4?1350:105);
@@ -207,6 +215,8 @@ package {
             skin("lamp",29,30,18,18);
             label(title,55,20,720,21,PAPER,true);
             label("调查记录   "+keyClues,930,24,165,16,MINT,false,"right");
+            saveStatus=label(book.problem?"存档异常":"",658,24,116,16,GOLD,true,"right");
+            button("slots","存档 / 读档",792,16,137);
             button("help","操作说明",1114,16,130);
         }
         private function footer(line:String,nav:Array):void {
@@ -223,6 +233,7 @@ package {
         }
         private function render():void {
             clearStage();
+            saveStatus=null;
             clockText=null;
             father=null;
             doubleImage=null;
@@ -257,8 +268,16 @@ package {
             label("夜 班 录 像     /     01",109,139,510,19,MINT,true);
             photo("ui_logo",68,187,477);
             label("别在第 14 帧停太久。",78,359,560,28);
-            button("begin","开始调查     ›",80,482,204,true,55);
-            button("help","操作说明",300,482,150,false,55);
+            var last:int=book.latest();
+            if(last>=0) {
+                var saved:Object=book.read(last);
+                button("resume","继续调查     ›",80,434,204,true,55);
+                label(book.describe(saved),300,445,536,18,PAPER,true);
+            }
+            button("begin",last>=0?"重新开始":"开始调查     ›",80,514,175,last<0,51);
+            button("slots","读取存档",267,514,146,false,51);
+            button("help","操作说明",425,514,144,false,51);
+            if(book.problem) label(book.problem,80,583,715,18,GOLD);
             label("最后十帧    /    THE LAST TEN FRAMES",78,643,740,16,FAINT);
         }
         private function warehouse():void {
@@ -615,6 +634,8 @@ package {
             label(title,58,557,790,19,GOLD,true);
             label(room=="true"?"这个世界真奇怪啊。":room=="normal"?"真奇怪了这个假期。":"真是奇怪啊这个世界。",55,594,900,38,PAPER,true);
             button("restart","返回标题",1057,610,165,true);
+            var retry:Object=book.read(0);
+            if(room=="bad" && retry && retry.room=="lab") button("retry","重试停机",868,610,170);
         }
         private function overlay():void {
             targets={};
@@ -623,9 +644,11 @@ package {
             skin("panel",198,86,884,548);
             button("close","返回    ×",904,122,125);
             switch(page) {
+                case "slots": slotMenu();break;
+                case "confirm": confirmMenu();break;
                 case "help":
                     label("值班手册",270,151,560,34,GOLD,true);
-                    label("留意物件边缘的微光，移上去会更亮，画面下方会显示动作。\n录像可用空格播放或暂停，方向键逐帧。暂停后点画面取证。\n向阿宁分别出示证据，再到店外比对两个年代的机位。\n在调查手记里重读记录、推断身份，也能提前结束假期。\n接回铜环才开始 45 秒倒计时。根据笔记和图纸依次停机。\n\n按 Esc 关闭本页。",270,240,750,20,PAPER,false,"left",330);
+                    label("留意物件边缘的微光，移上去会更亮，画面下方会显示动作。\n录像可用空格播放或暂停，方向键逐帧。暂停后点画面取证。\n向阿宁分别出示证据，再到店外比对两个年代的机位。\n在调查手记里重读记录、推断身份，也能提前结束假期。\n接回铜环才开始 45 秒倒计时。根据笔记和图纸依次停机。\n\n按 S 打开存档与读档，Esc 返回。停机前自动保存。",270,240,750,20,PAPER,false,"left",330);
                     break;
                 case "ask":
                     label("阿宁",268,147,600,30,GOLD,true);
@@ -648,7 +671,7 @@ package {
                 case "commit":
                     label("铜环的缺口",273,170,510,30,GOLD,true);
                     place("prop_device_fragment",394,406,116);
-                    label("接回残件后只有 45 秒。\n按错开关或超时会被卷入装置。\n笔记和结构图会留在控制台上。",564,248,466,19,PAPER,false,"left",165);
+                    label("停机前自动保存。接回后只有 45 秒。\n按错开关或超时会被卷入装置。\n笔记和结构图会留在控制台上。",564,248,466,19,PAPER,false,"left",165);
                     button("link","接回铜环，开始停机",554,478,334,true);
                     break;
                 case "restored":
@@ -662,10 +685,163 @@ package {
             }
         }
 
+        private function snapshot():Object {
+            return {room:room,frame:frameNo,flags:evidence,moved:moved,opened:doorOpened,
+                contact:contact,selected:selected,hint:page=="ask"?"":hint};
+        }
+
+        private function checkpoint():void {
+            if(!SaveBook.PLACES.hasOwnProperty(room)) return;
+            if(!book.write(0,snapshot())) {
+                trace("SAVE ERROR",book.problem);
+                if(saveStatus) saveStatus.text="存档异常";
+            }
+        }
+
+        private function flushResult(ok:Boolean):void {
+            if(page=="slots") {
+                notice=ok?"进度已写入本机。":book.problem;
+                render();
+            } else if(saveStatus) saveStatus.text=ok?"":"存档异常";
+        }
+
+        private function restore(i:int):void {
+            var data:Object=book.read(i);
+            if(!data || book.waiting) {
+                notice="无法读取该记录，请检查存储权限或选择其他存档。";
+                modal("slots");
+                return;
+            }
+            clearHighlights();
+            var old:Sprite=layer;
+            room=data.room;
+            evidence=data.flags;
+            keyClues=book.count(data);
+            moved=data.moved;
+            frameNo=data.frame;
+            doorOpened=data.opened;
+            contact=data.contact;
+            selected=data.selected;
+            hint=data.hint;
+            progress=deadline=0;
+            playing=pausedByHelp=approaching=slidingBox=worried=false;
+            page="";
+            transitionAt=getTimer();
+            render();
+            dissolve(old,315,0.35);
+            trace("LOADED",i,room,keyClues,frameNo,selected,contact);
+        }
+
+        private function writeManual():void {
+            var ok:Boolean=book.write(slot,snapshot());
+            notice=ok?"已保存到手动档 0"+slot+"。":book.problem;
+            trace("MANUAL",slot,ok,room,keyClues,frameNo);
+            modal("slots");
+        }
+
+        private function slotMenu():void {
+            var inGame:Boolean=room!="title";
+            label(inGame?"存档  /  读档":"读取进度",258,130,436,29,GOLD,true);
+            if(inGame) button("home","返回标题",738,122,147);
+            label("本机记录    /    自动档随调查更新，手动档由你保管。",260,183,729,17,FAINT);
+            for(var i:int=0;i<=3;i++) {
+                var y:int=226+i*80;
+                var record:Object=book.read(i);
+                var occupied:Boolean=book.occupied(i);
+                var name:String=i==0?"自动档":"手动 0"+i;
+                label(name,259,y+10,108,19,i?PAPER:GOLD,true);
+                if(record) {
+                    label(book.describe(record),378,y,370,18,PAPER,true);
+                    label(book.timeText(record),378,y+29,340,16,FAINT);
+                } else label(occupied?"版本不符或数据损坏":"空白录像带",378,y+10,340,18,FAINT);
+                if(!book.waiting && i && inGame) button("write"+i,occupied?"覆盖":"存档",761,y+4,115,!occupied);
+                if(!book.waiting && record) button("load"+i,"读取",891,y+4,124,!inGame);
+            }
+            label(book.problem || notice || "读档后录像会停在保存的帧。",258,552,773,17,GOLD,false,"left",56);
+        }
+
+        private function confirmMenu():void {
+            var title:String;
+            var line:String;
+            var command:String;
+            switch(intent) {
+                case "new":
+                    title="重新开始调查？";
+                    line="新进度将替换自动档。三个手动档都会保留。";
+                    command="开始新调查";
+                    break;
+                case "home":
+                    title="回到标题画面？";
+                    line="下次可从最近一次存档继续。需要保留当前位置时，请先手动存档。";
+                    command="返回标题";
+                    break;
+                case "write":
+                    title="覆盖手动档 0"+slot+"？";
+                    line="原记录会被当前进度替换，覆盖后无法撤销。";
+                    command="确认覆盖";
+                    break;
+                default:
+                    title=slot?"读取手动档 0"+slot+"？":"读取自动档？";
+                    line="将离开当前调查。继续操作后，自动档会跟随读取的进度更新。";
+                    command="确认读取";
+            }
+            label(title,266,196,725,30,GOLD,true);
+            label(line,268,269,720,21,PAPER,false,"left",108);
+            var record:Object=book.read(slot);
+            if(intent!="home" && record) label(book.describe(record)+"     "+book.timeText(record),268,389,730,18,MINT);
+            button("cancel","取消",267,473,164);
+            button("confirm",command,783,473,225,true);
+        }
+
+        private function saveAction(id:String):Boolean {
+            if(id=="resume") {restore(book.latest());return true;}
+            if(id=="retry") {restore(0);return true;}
+            if(id=="slots") {
+                pausedByHelp=playing;
+                playing=false;
+                notice="";
+                modal("slots");
+                return true;
+            }
+            if(id=="home" || (id=="begin" && book.occupied(0))) {
+                slot=0;
+                intent=id=="home"?"home":"new";
+                modal("confirm");
+                return true;
+            }
+            if(id.indexOf("load")==0 || id.indexOf("write")==0) {
+                slot=int(id.charAt(id.length-1));
+                intent=id.indexOf("load")==0?"load":"write";
+                if(intent=="write" && !book.occupied(slot)) writeManual();
+                else if(intent=="load" && room=="title") restore(slot);
+                else modal("confirm");
+                return true;
+            }
+            if(page=="confirm") {
+                if(id=="confirm") {
+                    if(intent=="new") {go("find");checkpoint();}
+                    else if(intent=="home") reset();
+                    else if(intent=="write") writeManual();
+                    else restore(slot);
+                } else modal(intent=="new"?"":"slots");
+                return true;
+            }
+            return false;
+        }
+
         override protected function act(id:String):void {
             if(id=="insert" || id=="insertButton" || id=="play") sound("spool");
             else if(id=="link" || ORDER.indexOf(id)>=0) sound("relay");
             else sound("key");
+            if(saveAction(id)) return;
+            // Only commit settled player choices. Loading and opening menus never write.
+            if(id=="link") checkpoint();
+            handleAction(id);
+            if(id!="help" && id!="close" && id!="restart" && id!="ask" && id!="console" && id!="consoleBtn")
+                checkpoint();
+        }
+
+        private function handleAction(id:String):void {
             if(id=="close") {
                 if(page=="ask") hint="";
                 if(pausedByHelp) { playing=true;nextFrameTime=getTimer()+500;pausedByHelp=false; }

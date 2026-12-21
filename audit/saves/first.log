@@ -1,0 +1,132 @@
+﻿VIEW title - 0 1 0
+BOOT fresh
+ACTION 1 1732 slots
+VIEW title slots 0 1 0
+ACTION 2 2231 close
+VIEW title - 0 1 0
+ACTION 3 2731 begin
+VIEW find - 0 1 0
+ACTION 4 3231 move
+VIEW find - 0 1 0
+ACTION 5 3733 takeTape
+VIEW desk - 1 1 0
+ACTION 6 4231 insert
+VIEW video - 1 1 0
+ACTION 7 4731 play
+VIEW video - 1 1 0
+ACTION 8 5231 seek3
+VIEW video - 1 3 0
+ACTION 9 5734 face
+VIEW video - 2 3 0
+ACTION 10 6232 seek12
+VIEW video - 2 12 0
+ACTION 11 6731 shape
+VIEW video - 3 12 0
+ACTION 12 7231 seek14
+VIEW video - 3 14 0
+ACTION 13 7731 shape
+VIEW video - 4 14 0
+ACTION 14 8231 slots
+VIEW video slots 4 14 0
+ACTION 15 8731 write1
+MANUAL 1 true video 4 14
+VIEW video slots 4 14 0
+ACTION 16 9231 WAIT
+ACTION 17 9731 WAIT
+ACTION 18 10231 close
+VIEW video - 4 14 0
+ACTION 19 10731 visit
+VIEW store - 4 14 0
+ACTION 20 11231 ask
+VIEW store ask 4 14 0
+ACTION 21 11731 askFace
+VIEW store ask 5 14 0
+ACTION 22 12231 askShadow
+VIEW store ask 6 14 0
+ACTION 23 12731 close
+VIEW store - 6 14 0
+ACTION 24 13232 stock
+VIEW stock - 6 14 0
+ACTION 25 13731 note
+VIEW stock note 7 14 0
+ACTION 26 14232 close
+VIEW stock - 7 14 0
+ACTION 27 14732 photo
+VIEW stock photo 8 14 0
+ACTION 28 15232 close
+VIEW stock - 8 14 0
+ACTION 29 15732 ring
+VIEW stock - 9 14 0
+ACTION 30 16232 slots
+VIEW stock slots 9 14 0
+ACTION 31 16732 write2
+MANUAL 2 true stock 9 14
+VIEW stock slots 9 14 0
+ACTION 32 17235 write1
+VIEW stock confirm 9 14 0
+ACTION 33 17732 cancel
+VIEW stock slots 9 14 0
+ACTION 34 18232 close
+VIEW stock - 9 14 0
+ACTION 35 18732 shop
+VIEW store - 9 14 0
+ACTION 36 19232 street
+VIEW street - 9 14 0
+ACTION 37 19732 compare
+VIEW compare - 9 14 0
+ACTION 38 20232 old_tree
+VIEW compare - 9 14 0
+ACTION 39 20732 now_tree
+VIEW compare - 9 14 0
+ACTION 40 21232 old_sign
+VIEW compare - 9 14 0
+ACTION 41 21732 slots
+VIEW compare slots 9 14 0
+ACTION 42 22232 write3
+MANUAL 3 true compare 9 14
+VIEW compare slots 9 14 0
+ACTION 43 22732 WAIT
+ACTION 44 23232 WAIT
+ACTION 45 23732 close
+VIEW compare - 9 14 0
+ACTION 46 24232 now_sign
+VIEW compare - 10 14 0
+ACTION 47 24731 street
+VIEW street - 10 14 0
+ACTION 48 25231 warn
+VIEW street - 11 14 0
+ACTION 49 25731 shop
+VIEW store - 11 14 0
+ACTION 50 26231 board
+VIEW board - 11 14 0
+ACTION 51 26731 pair_family
+VIEW board - 11 14 0
+ACTION 52 27231 pair_photo
+VIEW board - 12 14 0
+ACTION 53 27731 stock
+VIEW stock - 12 14 0
+ACTION 54 28231 door
+VIEW lab - 12 14 0
+ACTION 55 28731 touch
+VIEW lab - 12 14 0
+ACTION 56 29232 touch
+VIEW lab - 13 14 0
+ACTION 57 29732 console
+VIEW lab commit 13 14 0
+ACTION 58 30232 link
+VIEW panel - 13 14 0
+ACTION 59 30732 west
+VIEW fog - 13 14 0
+ACTION 60 31232 WAIT
+ACTION 61 31732 coat
+VIEW black - 13 14 0
+ACTION 62 32232 WAIT
+ACTION 63 32732 WAIT
+VIEW bad - 13 14 0
+ACTION 64 33231 WAIT
+ACTION 65 33731 WAIT
+ACTION 66 34231 restart
+VIEW title - 0 1 0
+ACTION 67 34732 WAIT
+ACTION 68 35232 WAIT
+FINISH 35732

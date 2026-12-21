@@ -1,0 +1,85 @@
+﻿VIEW title - 0 1 0
+ACTION 1 2064 begin
+VIEW find - 0 1 0
+ACTION 2 2608 move
+VIEW find - 0 1 0
+ACTION 3 3148 KEY
+VIEW find slots 0 1 0
+ACTION 4 3693 write1
+MANUAL 1 true find 0 1
+VIEW find slots 0 1 0
+ACTION 5 4232 WAIT
+ACTION 6 4772 WAIT
+ACTION 7 5316 esc
+VIEW find - 0 1 0
+ACTION 8 5856 takeTape
+VIEW desk - 1 1 0
+ACTION 9 6396 KEY
+VIEW desk slots 1 1 0
+ACTION 10 6940 write1
+VIEW desk confirm 1 1 0
+ACTION 11 7485 WAIT
+ACTION 12 8024 WAIT
+ACTION 13 8563 confirm
+MANUAL 1 true desk 1 1
+VIEW desk slots 1 1 0
+ACTION 14 9108 WAIT
+ACTION 15 9648 WAIT
+ACTION 16 10192 home
+VIEW desk confirm 1 1 0
+ACTION 17 10732 confirm
+VIEW title - 0 1 0
+ACTION 18 11272 begin
+VIEW title confirm 0 1 0
+ACTION 19 11816 confirm
+VIEW find - 0 1 0
+ACTION 20 12357 move
+VIEW find - 0 1 0
+ACTION 21 12900 takeTape
+VIEW desk - 1 1 0
+ACTION 22 13440 insert
+VIEW video - 1 1 0
+ACTION 23 13987 KEY
+VIEW video slots 1 1 0
+ACTION 24 14527 write2
+MANUAL 2 true video 1 1
+VIEW video slots 1 1 0
+ACTION 25 15063 esc
+VIEW video - 1 1 0
+VIEW video - 1 2 0
+ACTION 26 15630 KEY
+VIEW video slots 1 2 0
+ACTION 27 16192 load1
+VIEW video confirm 1 2 0
+ACTION 28 16732 confirm
+VIEW desk - 1 1 0
+LOADED 1 desk 1 1  false
+ACTION 29 17271 KEY
+VIEW desk slots 1 1 0
+ACTION 30 17815 load2
+VIEW desk confirm 1 1 0
+ACTION 31 18355 confirm
+VIEW video - 1 1 0
+LOADED 2 video 1 1  false
+ACTION 32 18899 visit
+VIEW store - 1 1 0
+ACTION 33 19439 board
+VIEW board - 1 1 0
+ACTION 34 19985 finish
+VIEW return - 1 1 0
+ACTION 35 20524 drawer
+VIEW stow - 1 1 0
+ACTION 36 21063 WAIT
+ACTION 37 21608 WAIT
+VIEW normal - 1 1 0
+ACTION 38 22150 WAIT
+ACTION 39 22692 WAIT
+ACTION 40 23232 WAIT
+ACTION 41 23772 restart
+VIEW title - 0 1 0
+ACTION 42 24316 slots
+VIEW title slots 0 1 0
+ACTION 43 24856 load1
+VIEW desk - 1 1 0
+LOADED 1 desk 1 1  false
+FINISH 25400

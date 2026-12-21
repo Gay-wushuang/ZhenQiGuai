@@ -8,6 +8,7 @@ function copyFile(from, to) {
 }
 copyFile(source+"NightShiftV2.fla", "Review.fla");
 copyFile(source+"StageView.as", "StageView.as");
+copyFile(source+"SaveBook.as", "SaveBook.as");
 copyFile(source+"Investigation.as", "Investigation.as");
 copyFile(dir+"Playback.as", "Playback.as");
 var d = fl.openDocument(temp+"Review.fla");
