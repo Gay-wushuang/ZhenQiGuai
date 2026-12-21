@@ -1,0 +1,67 @@
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="弹窗" itemID="4f3c0001-00000096" lastModified="1765000000">
+  <timeline>
+    <DOMTimeline name="弹窗">
+      <layers>
+        <DOMLayer name="文本层" color="#4FFF4F" autoNamed="false">
+          <frames>
+            <DOMFrame index="0" duration="1" keyMode="9728">
+              <elements>
+      <DOMDynamicText name="txt_content" width="300" height="36" lineType="multiline">
+        <matrix><Matrix tx="490" ty="620"/></matrix>
+        <textRuns>
+          <DOMTextRun>
+            <characters>请输入文本测试</characters>
+            <textAttrs>
+              <DOMTextAttrs alignment="center" aliasText="false" lineHeight="34" size="26" bitmapSize="520" face="SimSun" fillColor="#EAF6F4"/>
+            </textAttrs>
+          </DOMTextRun>
+        </textRuns>
+      </DOMDynamicText>
+      <DOMDynamicText name="btn_close" width="30" height="30" lineType="singleLine">
+        <matrix><Matrix tx="784" ty="595"/></matrix>
+        <textRuns>
+          <DOMTextRun>
+            <characters>×</characters>
+            <textAttrs>
+              <DOMTextAttrs alignment="center" aliasText="false" lineHeight="35" size="26" bitmapSize="520" face="SimSun" fillColor="#9FE3D8"/>
+            </textAttrs>
+          </DOMTextRun>
+        </textRuns>
+      </DOMDynamicText>
+              </elements>
+            </DOMFrame>
+          </frames>
+        </DOMLayer>
+        <DOMLayer name="背景框" color="#4FFF4F" autoNamed="false">
+          <frames>
+            <DOMFrame index="0" duration="1" keyMode="9728">
+              <elements>
+      <DOMBitmapInstance libraryItemName="界面_弹窗背景框.png">
+        <matrix>
+          <Matrix a="1" b="0" c="0" d="1" tx="460" ty="590"/>
+        </matrix>
+      </DOMBitmapInstance>
+              </elements>
+            </DOMFrame>
+          </frames>
+        </DOMLayer>
+        <DOMLayer name="点击遮罩" color="#4FFF4F" current="true" isSelected="true" autoNamed="false">
+          <frames>
+            <DOMFrame index="0" duration="1" keyMode="9728">
+              <elements>
+      <DOMSymbolInstance name="hit_area" libraryItemName="弹窗点击遮罩" symbolType="movie clip">
+        <matrix>
+          <Matrix a="1" b="0" c="0" d="1" tx="0" ty="0"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+              </elements>
+            </DOMFrame>
+          </frames>
+        </DOMLayer>
+      </layers>
+    </DOMTimeline>
+  </timeline>
+</DOMSymbolItem>

@@ -1,0 +1,1251 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DOMDocument xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" width="1280" height="720" frameRate="24" currentTimeline="1" xflVersion="2.971" creatorInfo="Adobe Animate" platform="Windows" versionInfo="Saved by Animate" majorVersion="19" minorVersion="2" buildNumber="408" backgroundColor="#000000" nextSceneIdentifier="2" playOptionsPlayLoop="false" playOptionsPlayPages="false" playOptionsPlayFrameActions="false" filetypeGUID="DD0DDBBF-5BEF-45B2-9F24-A3048D2A676F" fileGUID="3AB0C0F31C0A4E3A9F2D6C1B8E5A7D40">
+  <media>
+      <DOMBitmapItem name="阿宁_微笑.png" itemID="4f3c0000-00000001" sourceExternalFilepath="./LIBRARY/阿宁_微笑.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="阿宁_微笑.png" bitmapDataHRef="M 1 1765000001.dat" frameRight="10000" frameBottom="16000"/>
+      <DOMBitmapItem name="阿宁_惊讶.png" itemID="4f3c0000-00000002" sourceExternalFilepath="./LIBRARY/阿宁_惊讶.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="阿宁_惊讶.png" bitmapDataHRef="M 2 1765000002.dat" frameRight="10000" frameBottom="16000"/>
+      <DOMBitmapItem name="黑衣人_正面.png" itemID="4f3c0000-00000003" sourceExternalFilepath="./LIBRARY/黑衣人_正面.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="黑衣人_正面.png" bitmapDataHRef="M 3 1765000003.dat" frameRight="9200" frameBottom="16000"/>
+      <DOMBitmapItem name="黑衣人_背影.png" itemID="4f3c0000-00000004" sourceExternalFilepath="./LIBRARY/黑衣人_背影.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="黑衣人_背影.png" bitmapDataHRef="M 4 1765000004.dat" frameRight="9200" frameBottom="16000"/>
+      <DOMBitmapItem name="橘猫_醒来.png" itemID="4f3c0000-00000005" sourceExternalFilepath="./LIBRARY/橘猫_醒来.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="橘猫_醒来.png" bitmapDataHRef="M 5 1765000005.dat" frameRight="7200" frameBottom="7600"/>
+      <DOMBitmapItem name="橘猫_熟睡.png" itemID="4f3c0000-00000006" sourceExternalFilepath="./LIBRARY/橘猫_熟睡.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="橘猫_熟睡.png" bitmapDataHRef="M 6 1765000006.dat" frameRight="7200" frameBottom="6000"/>
+      <DOMBitmapItem name="陈屿_异化.png" itemID="4f3c0000-00000007" sourceExternalFilepath="./LIBRARY/陈屿_异化.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="陈屿_异化.png" bitmapDataHRef="M 7 1765000007.dat" frameRight="10400" frameBottom="16000"/>
+      <DOMBitmapItem name="陈屿_正常.png" itemID="4f3c0000-00000008" sourceExternalFilepath="./LIBRARY/陈屿_正常.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="陈屿_正常.png" bitmapDataHRef="M 8 1765000008.dat" frameRight="10400" frameBottom="16000"/>
+      <DOMBitmapItem name="主角_手电.png" itemID="4f3c0000-00000009" sourceExternalFilepath="./LIBRARY/主角_手电.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="主角_手电.png" bitmapDataHRef="M 9 1765000009.dat" frameRight="10400" frameBottom="16000"/>
+      <DOMBitmapItem name="主角_日常.png" itemID="4f3c0000-0000000a" sourceExternalFilepath="./LIBRARY/主角_日常.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="主角_日常.png" bitmapDataHRef="M 10 1765000010.dat" frameRight="10400" frameBottom="16000"/>
+      <DOMBitmapItem name="主角_不安.png" itemID="4f3c0000-0000000b" sourceExternalFilepath="./LIBRARY/主角_不安.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="主角_不安.png" bitmapDataHRef="M 11 1765000011.dat" frameRight="10400" frameBottom="16000"/>
+      <DOMBitmapItem name="学者_异化.png" itemID="4f3c0000-0000000c" sourceExternalFilepath="./LIBRARY/学者_异化.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="学者_异化.png" bitmapDataHRef="M 12 1765000012.dat" frameRight="10400" frameBottom="16000"/>
+      <DOMBitmapItem name="学者_正常.png" itemID="4f3c0000-0000000d" sourceExternalFilepath="./LIBRARY/学者_正常.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="学者_正常.png" bitmapDataHRef="M 13 1765000013.dat" frameRight="10400" frameBottom="16000"/>
+      <DOMBitmapItem name="黑影.png" itemID="4f3c0000-0000000e" sourceExternalFilepath="./LIBRARY/黑影.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="黑影.png" bitmapDataHRef="M 14 1765000014.dat" frameRight="9600" frameBottom="16000"/>
+      <DOMBitmapItem name="特效_核心辉光.png" itemID="4f3c0000-0000000f" sourceExternalFilepath="./LIBRARY/特效_核心辉光.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="特效_核心辉光.png" bitmapDataHRef="M 15 1765000015.dat" frameRight="12800" frameBottom="12800"/>
+      <DOMBitmapItem name="特效_灰雾.png" itemID="4f3c0000-00000010" sourceExternalFilepath="./LIBRARY/特效_灰雾.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="特效_灰雾.png" bitmapDataHRef="M 16 1765000016.dat" frameRight="25600" frameBottom="14400"/>
+      <DOMBitmapItem name="特效_卷入.png" itemID="4f3c0000-00000011" sourceExternalFilepath="./LIBRARY/特效_卷入.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="特效_卷入.png" bitmapDataHRef="M 17 1765000017.dat" frameRight="25600" frameBottom="14400"/>
+      <DOMBitmapItem name="特效_扫描线.png" itemID="4f3c0000-00000012" sourceExternalFilepath="./LIBRARY/特效_扫描线.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="特效_扫描线.png" bitmapDataHRef="M 18 1765000018.dat" frameRight="25600" frameBottom="14400"/>
+      <DOMBitmapItem name="道具_路牌对照照.png" itemID="4f3c0000-00000013" sourceExternalFilepath="./LIBRARY/道具_路牌对照照.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="道具_路牌对照照.png" bitmapDataHRef="M 19 1765000019.dat" frameRight="15200" frameBottom="9200"/>
+      <DOMBitmapItem name="道具_装置结构图.png" itemID="4f3c0000-00000014" sourceExternalFilepath="./LIBRARY/道具_装置结构图.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="道具_装置结构图.png" bitmapDataHRef="M 20 1765000020.dat" frameRight="12800" frameBottom="15200"/>
+      <DOMBitmapItem name="道具_纸箱.png" itemID="4f3c0000-00000015" sourceExternalFilepath="./LIBRARY/道具_纸箱.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="道具_纸箱.png" bitmapDataHRef="M 21 1765000021.dat" frameRight="9600" frameBottom="7200"/>
+      <DOMBitmapItem name="道具_装置操作面板.png" itemID="4f3c0000-00000016" sourceExternalFilepath="./LIBRARY/道具_装置操作面板.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="道具_装置操作面板.png" bitmapDataHRef="M 22 1765000022.dat" frameRight="14400" frameBottom="10000"/>
+      <DOMBitmapItem name="道具_抽屉.png" itemID="4f3c0000-00000017" sourceExternalFilepath="./LIBRARY/道具_抽屉.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="道具_抽屉.png" bitmapDataHRef="M 23 1765000023.dat" frameRight="12800" frameBottom="8800"/>
+      <DOMBitmapItem name="道具_旧笔记.png" itemID="4f3c0000-00000018" sourceExternalFilepath="./LIBRARY/道具_旧笔记.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="道具_旧笔记.png" bitmapDataHRef="M 24 1765000024.dat" frameRight="10400" frameBottom="13600"/>
+      <DOMBitmapItem name="道具_铁门打开.png" itemID="4f3c0000-00000019" sourceExternalFilepath="./LIBRARY/道具_铁门打开.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="道具_铁门打开.png" bitmapDataHRef="M 25 1765000025.dat" frameRight="10400" frameBottom="13600"/>
+      <DOMBitmapItem name="道具_地下室楼梯.png" itemID="4f3c0000-0000001a" sourceExternalFilepath="./LIBRARY/道具_地下室楼梯.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="道具_地下室楼梯.png" bitmapDataHRef="M 26 1765000026.dat" frameRight="5800" frameBottom="11200"/>
+      <DOMBitmapItem name="道具_开关.png" itemID="4f3c0000-0000001b" sourceExternalFilepath="./LIBRARY/道具_开关.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="道具_开关.png" bitmapDataHRef="M 27 1765000027.dat" frameRight="12000" frameBottom="4400"/>
+      <DOMBitmapItem name="道具_黑外套.png" itemID="4f3c0000-0000001c" sourceExternalFilepath="./LIBRARY/道具_黑外套.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="道具_黑外套.png" bitmapDataHRef="M 28 1765000028.dat" frameRight="8000" frameBottom="12000"/>
+      <DOMBitmapItem name="道具_装置核心.png" itemID="4f3c0000-0000001d" sourceExternalFilepath="./LIBRARY/道具_装置核心.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="道具_装置核心.png" bitmapDataHRef="M 29 1765000029.dat" frameRight="10400" frameBottom="12400"/>
+      <DOMBitmapItem name="道具_手电筒.png" itemID="4f3c0000-0000001e" sourceExternalFilepath="./LIBRARY/道具_手电筒.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="道具_手电筒.png" bitmapDataHRef="M 30 1765000030.dat" frameRight="8000" frameBottom="3600"/>
+      <DOMBitmapItem name="道具_铁门锁住.png" itemID="4f3c0000-0000001f" sourceExternalFilepath="./LIBRARY/道具_铁门锁住.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="道具_铁门锁住.png" bitmapDataHRef="M 31 1765000031.dat" frameRight="8400" frameBottom="12800"/>
+      <DOMBitmapItem name="道具_父子旧照.png" itemID="4f3c0000-00000020" sourceExternalFilepath="./LIBRARY/道具_父子旧照.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="道具_父子旧照.png" bitmapDataHRef="M 32 1765000032.dat" frameRight="8800" frameBottom="10400"/>
+      <DOMBitmapItem name="道具_录像带.png" itemID="4f3c0000-00000021" sourceExternalFilepath="./LIBRARY/道具_录像带.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="道具_录像带.png" bitmapDataHRef="M 33 1765000033.dat" frameRight="10400" frameBottom="7200"/>
+      <DOMBitmapItem name="场景_地下室装置.png" itemID="4f3c0000-00000022" sourceExternalFilepath="./LIBRARY/场景_地下室装置.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="场景_地下室装置.png" bitmapDataHRef="M 34 1765000034.dat" frameRight="25600" frameBottom="14400"/>
+      <DOMBitmapItem name="场景_地下室装置关闭.png" itemID="4f3c0000-00000023" sourceExternalFilepath="./LIBRARY/场景_地下室装置关闭.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="场景_地下室装置关闭.png" bitmapDataHRef="M 35 1765000035.dat" frameRight="25600" frameBottom="14400"/>
+      <DOMBitmapItem name="场景_线索墙.png" itemID="4f3c0000-00000024" sourceExternalFilepath="./LIBRARY/场景_线索墙.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="场景_线索墙.png" bitmapDataHRef="M 36 1765000036.dat" frameRight="25600" frameBottom="14400"/>
+      <DOMBitmapItem name="场景_灰雾世界.png" itemID="4f3c0000-00000025" sourceExternalFilepath="./LIBRARY/场景_灰雾世界.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="场景_灰雾世界.png" bitmapDataHRef="M 37 1765000037.dat" frameRight="25600" frameBottom="14400"/>
+      <DOMBitmapItem name="场景_深夜书桌.png" itemID="4f3c0000-00000026" sourceExternalFilepath="./LIBRARY/场景_深夜书桌.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="场景_深夜书桌.png" bitmapDataHRef="M 38 1765000038.dat" frameRight="25600" frameBottom="14400"/>
+      <DOMBitmapItem name="场景_河道现在.png" itemID="4f3c0000-00000027" sourceExternalFilepath="./LIBRARY/场景_河道现在.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="场景_河道现在.png" bitmapDataHRef="M 39 1765000039.dat" frameRight="25600" frameBottom="14400"/>
+      <DOMBitmapItem name="场景_夜晚店门口.png" itemID="4f3c0000-00000028" sourceExternalFilepath="./LIBRARY/场景_夜晚店门口.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="场景_夜晚店门口.png" bitmapDataHRef="M 40 1765000040.dat" frameRight="25600" frameBottom="14400"/>
+      <DOMBitmapItem name="场景_便利店内部.png" itemID="4f3c0000-00000029" sourceExternalFilepath="./LIBRARY/场景_便利店内部.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="场景_便利店内部.png" bitmapDataHRef="M 41 1765000041.dat" frameRight="25600" frameBottom="14400"/>
+      <DOMBitmapItem name="场景_录像带店门口.png" itemID="4f3c0000-0000002a" sourceExternalFilepath="./LIBRARY/场景_录像带店门口.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="场景_录像带店门口.png" bitmapDataHRef="M 42 1765000042.dat" frameRight="25600" frameBottom="14400"/>
+      <DOMBitmapItem name="场景_仓库.png" itemID="4f3c0000-0000002b" sourceExternalFilepath="./LIBRARY/场景_仓库.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="场景_仓库.png" bitmapDataHRef="M 43 1765000043.dat" frameRight="25600" frameBottom="14400"/>
+      <DOMBitmapItem name="界面_线索栏.png" itemID="4f3c0000-0000002c" sourceExternalFilepath="./LIBRARY/界面_线索栏.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="界面_线索栏.png" bitmapDataHRef="M 44 1765000044.dat" frameRight="9600" frameBottom="12400"/>
+      <DOMBitmapItem name="界面_线索墙图钉.png" itemID="4f3c0000-0000002d" sourceExternalFilepath="./LIBRARY/界面_线索墙图钉.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="界面_线索墙图钉.png" bitmapDataHRef="M 45 1765000045.dat" frameRight="20000" frameBottom="12800"/>
+      <DOMBitmapItem name="界面_倒计时.png" itemID="4f3c0000-0000002e" sourceExternalFilepath="./LIBRARY/界面_倒计时.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="界面_倒计时.png" bitmapDataHRef="M 46 1765000046.dat" frameRight="7200" frameBottom="3600"/>
+      <DOMBitmapItem name="界面_标题开始.png" itemID="4f3c0000-0000002f" sourceExternalFilepath="./LIBRARY/界面_标题开始.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="界面_标题开始.png" bitmapDataHRef="M 47 1765000047.dat" frameRight="25600" frameBottom="14400"/>
+      <DOMBitmapItem name="界面_弹窗背景框.png" itemID="4f3c0000-00000030" sourceExternalFilepath="./LIBRARY/界面_弹窗背景框.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="界面_弹窗背景框.png" bitmapDataHRef="M 48 1765000048.dat" frameRight="7200" frameBottom="1920"/>
+      <DOMBitmapItem name="录像_第005帧.png" itemID="4f3c0000-00000031" sourceExternalFilepath="./LIBRARY/录像_第005帧.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="录像_第005帧.png" bitmapDataHRef="M 49 1765000049.dat" frameRight="19200" frameBottom="10800"/>
+      <DOMBitmapItem name="录像_第009帧.png" itemID="4f3c0000-00000032" sourceExternalFilepath="./LIBRARY/录像_第009帧.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="录像_第009帧.png" bitmapDataHRef="M 50 1765000050.dat" frameRight="19200" frameBottom="10800"/>
+      <DOMBitmapItem name="录像_第012帧.png" itemID="4f3c0000-00000033" sourceExternalFilepath="./LIBRARY/录像_第012帧.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="录像_第012帧.png" bitmapDataHRef="M 51 1765000051.dat" frameRight="19200" frameBottom="10800"/>
+      <DOMBitmapItem name="录像_第014帧.png" itemID="4f3c0000-00000034" sourceExternalFilepath="./LIBRARY/录像_第014帧.png" sourceLastImported="1765000000" sourcePlatform="windows" originalCompressionType="lossless" quality="50" href="录像_第014帧.png" bitmapDataHRef="M 52 1765000052.dat" frameRight="19200" frameBottom="10800"/>
+  </media>
+  <symbols>
+      <Include href="主角_常态.xml" loadImmediate="true" itemID="4f3c0000-00000035" lastModified="1765000000"/>
+      <Include href="主角_点击态.xml" loadImmediate="true" itemID="4f3c0000-00000037" lastModified="1765000000"/>
+      <Include href="主角_手电.xml" loadImmediate="true" itemID="4f3c0000-00000039" lastModified="1765000000"/>
+      <Include href="角色_主角.xml" loadImmediate="true" itemID="4f3c0000-0000003b" lastModified="1765000000"/>
+      <Include href="阿宁_常态.xml" loadImmediate="true" itemID="4f3c0000-0000003d" lastModified="1765000000"/>
+      <Include href="阿宁_点击态.xml" loadImmediate="true" itemID="4f3c0000-0000003f" lastModified="1765000000"/>
+      <Include href="角色_阿宁.xml" loadImmediate="true" itemID="4f3c0000-00000041" lastModified="1765000000"/>
+      <Include href="陈屿_常态.xml" loadImmediate="true" itemID="4f3c0000-00000043" lastModified="1765000000"/>
+      <Include href="陈屿_异化态.xml" loadImmediate="true" itemID="4f3c0000-00000045" lastModified="1765000000"/>
+      <Include href="角色_陈屿.xml" loadImmediate="true" itemID="4f3c0000-00000047" lastModified="1765000000"/>
+      <Include href="学者_常态.xml" loadImmediate="true" itemID="4f3c0000-00000049" lastModified="1765000000"/>
+      <Include href="学者_异化态.xml" loadImmediate="true" itemID="4f3c0000-0000004b" lastModified="1765000000"/>
+      <Include href="角色_学者.xml" loadImmediate="true" itemID="4f3c0000-0000004d" lastModified="1765000000"/>
+      <Include href="黑衣人_常态.xml" loadImmediate="true" itemID="4f3c0000-0000004f" lastModified="1765000000"/>
+      <Include href="黑衣人_背影态.xml" loadImmediate="true" itemID="4f3c0000-00000051" lastModified="1765000000"/>
+      <Include href="角色_黑衣人.xml" loadImmediate="true" itemID="4f3c0000-00000053" lastModified="1765000000"/>
+      <Include href="橘猫_常态.xml" loadImmediate="true" itemID="4f3c0000-00000055" lastModified="1765000000"/>
+      <Include href="橘猫_醒来态.xml" loadImmediate="true" itemID="4f3c0000-00000057" lastModified="1765000000"/>
+      <Include href="角色_橘猫.xml" loadImmediate="true" itemID="4f3c0000-00000059" lastModified="1765000000"/>
+      <Include href="黑影_常态.xml" loadImmediate="true" itemID="4f3c0000-0000005b" lastModified="1765000000"/>
+      <Include href="角色_黑影.xml" loadImmediate="true" itemID="4f3c0000-0000005d" lastModified="1765000000"/>
+      <Include href="录像带.xml" loadImmediate="true" itemID="4f3c0000-0000005f" lastModified="1765000000"/>
+      <Include href="旧笔记.xml" loadImmediate="true" itemID="4f3c0000-00000061" lastModified="1765000000"/>
+      <Include href="抽屉.xml" loadImmediate="true" itemID="4f3c0000-00000063" lastModified="1765000000"/>
+      <Include href="纸箱.xml" loadImmediate="true" itemID="4f3c0001-00000065" lastModified="1765000000"/>
+      <Include href="装置结构图.xml" loadImmediate="true" itemID="4f3c0001-00000067" lastModified="1765000000"/>
+      <Include href="黑外套.xml" loadImmediate="true" itemID="4f3c0001-00000069" lastModified="1765000000"/>
+      <Include href="父子旧照.xml" loadImmediate="true" itemID="4f3c0001-0000006b" lastModified="1765000000"/>
+      <Include href="手电筒.xml" loadImmediate="true" itemID="4f3c0001-0000006d" lastModified="1765000000"/>
+      <Include href="路牌对照照.xml" loadImmediate="true" itemID="4f3c0001-0000006f" lastModified="1765000000"/>
+      <Include href="地下室楼梯.xml" loadImmediate="true" itemID="4f3c0001-00000071" lastModified="1765000000"/>
+      <Include href="装置核心.xml" loadImmediate="true" itemID="4f3c0001-00000073" lastModified="1765000000"/>
+      <Include href="装置操作面板.xml" loadImmediate="true" itemID="4f3c0001-00000075" lastModified="1765000000"/>
+      <Include href="开关.xml" loadImmediate="true" itemID="4f3c0001-00000077" lastModified="1765000000"/>
+      <Include href="录像第005帧.xml" loadImmediate="true" itemID="4f3c0001-00000079" lastModified="1765000000"/>
+      <Include href="录像第009帧.xml" loadImmediate="true" itemID="4f3c0001-0000007b" lastModified="1765000000"/>
+      <Include href="录像第012帧.xml" loadImmediate="true" itemID="4f3c0001-0000007d" lastModified="1765000000"/>
+      <Include href="录像第014帧.xml" loadImmediate="true" itemID="4f3c0001-0000007f" lastModified="1765000000"/>
+      <Include href="标题开始按钮.xml" loadImmediate="true" itemID="4f3c0001-00000081" lastModified="1765000000"/>
+      <Include href="线索栏.xml" loadImmediate="true" itemID="4f3c0001-00000083" lastModified="1765000000"/>
+      <Include href="倒计时面板.xml" loadImmediate="true" itemID="4f3c0001-00000085" lastModified="1765000000"/>
+      <Include href="线索墙图钉.xml" loadImmediate="true" itemID="4f3c0001-00000087" lastModified="1765000000"/>
+      <Include href="特效_扫描线.xml" loadImmediate="true" itemID="4f3c0001-00000089" lastModified="1765000000"/>
+      <Include href="特效_灰雾.xml" loadImmediate="true" itemID="4f3c0001-0000008b" lastModified="1765000000"/>
+      <Include href="特效_核心辉光.xml" loadImmediate="true" itemID="4f3c0001-0000008d" lastModified="1765000000"/>
+      <Include href="特效_卷入.xml" loadImmediate="true" itemID="4f3c0001-0000008f" lastModified="1765000000"/>
+      <Include href="仓库铁门.xml" loadImmediate="true" itemID="4f3c0001-00000091" lastModified="1765000000"/>
+      <Include href="弹窗点击遮罩.xml" loadImmediate="true" itemID="4f3c0001-00000093" lastModified="1765000000"/>
+      <Include href="弹窗.xml" loadImmediate="true" itemID="4f3c0001-00000095" lastModified="1765000000"/>
+  </symbols>
+  <timelines>
+    <DOMTimeline name="主时间轴">
+      <layers>
+      <DOMLayer name="动作代码层" color="#FF4F4F" current="true" isSelected="true" autoNamed="false">
+        <frames>
+          <DOMFrame index="0" duration="1" keyMode="9728">
+            <Actionscript>
+              <script name="动作代码层" type="actionscript3"><![CDATA[
+/* ============================================================
+   最后十帧 · 交互式点击剧情框架（ActionScript 3.0）
+   ------------------------------------------------------------
+   keyClues        线索计数（全局）
+   CLUE_UNLOCK     地下室入口解锁阈值
+   CLUE_TRUE_END   真结局线索阈值
+   TEST_TEXT       所有可点击剧情物件统一弹出的测试文本
+   结局判定         judgeEnding()（终局正确操作）
+   超时判定         onTick()（地下室倒计时结束 → 坏结局）
+   ============================================================ */
+
+import flash.display.DisplayObject;
+import flash.display.MovieClip;
+import flash.events.Event;
+import flash.events.MouseEvent;
+import flash.events.TimerEvent;
+import flash.text.TextField;
+import flash.ui.Mouse;
+import flash.ui.MouseCursor;
+import flash.utils.Timer;
+
+// ---------------- 全局配置（改这里即可调剧情平衡） ----------------
+var TEST_TEXT:String = "请输入文本测试";
+var CLUE_TOTAL:int = 12;
+var CLUE_UNLOCK:int = 6;
+var CLUE_TRUE_END:int = 9;
+var BASEMENT_SECONDS:int = 30;
+var FRAME_RATE:int = 24;
+
+// ---------------- 全局状态 ----------------
+var keyClues:int = 0;
+var collected:Object = {};
+var basementFramesLeft:int = 0;
+var basementTimerOn:Boolean = false;
+// 当前处于「点击态」的人物（同一时间只允许一个人物处于点击态）
+var activeActionChar:MovieClip = null;
+var activeActionBackFrame:int = 1;
+
+// ---------------- 手型光标 ----------------
+function onOver(e:MouseEvent):void {
+	Mouse.cursor = MouseCursor.HAND;
+}
+function onOut(e:MouseEvent):void {
+	Mouse.cursor = MouseCursor.AUTO;
+}
+
+// ---------------- 人物动作切换（常态 / 点击态 互斥，绝不同时播放） ----------------
+// 人物容器元件每一帧只放一个状态：第 1 帧=常态，其余帧=点击动作帧。
+// 点击人物时调用 playCharAction 切到点击态；弹窗关闭或切到别的交互时调用 restoreCharAction 立刻切回常态。
+function playCharAction(mc:MovieClip, actionFrame:int, normalFrame:int):void {
+	if (mc == null) { return; }
+	restoreCharAction();
+	mc.gotoAndStop(actionFrame);
+	activeActionChar = mc;
+	activeActionBackFrame = normalFrame;
+}
+function restoreCharAction():void {
+	if (activeActionChar != null) {
+		activeActionChar.gotoAndStop(activeActionBackFrame);
+		activeActionChar = null;
+	}
+}
+
+// ---------------- 弹窗（背景框 + 动态文本） ----------------
+function showPopup(msg:String):void {
+	restoreCharAction();
+	var tf:TextField = popup_mc.txt_content as TextField;
+	if (tf != null) { tf.text = msg; }
+	popup_mc.visible = true;
+}
+function closePopup():void {
+	restoreCharAction();
+	if (popup_mc != null) { popup_mc.visible = false; }
+	Mouse.cursor = MouseCursor.AUTO;
+}
+
+// ---------------- 线索与 HUD ----------------
+function updateHUD():void {
+	var tfClue:TextField = txt_cluecount as TextField;
+	if (tfClue != null) {
+		tfClue.text = "线索 " + keyClues + " / " + CLUE_TOTAL;
+	}
+	var tfHint:TextField = txt_hint as TextField;
+	if (tfHint != null) {
+		if (keyClues >= CLUE_TRUE_END) {
+			tfHint.text = "线索充足，可在终局按下开关关掉装置";
+		} else if (keyClues >= CLUE_UNLOCK) {
+			tfHint.text = "地下室入口已解锁，可前往仓库点击铁门进入";
+		} else {
+			tfHint.text = "线索不足，继续在便利店 / 仓库 / 河道调查";
+		}
+	}
+}
+function collectClue(id:String):void {
+	if (collected[id] == true) { return; }
+	collected[id] = true;
+	keyClues = keyClues + 1;
+	updateHUD();
+}
+
+// ---------------- 交互绑定 ----------------
+function bindClick(obj:DisplayObject, id:String, isClue:Boolean, extra:Function = null):void {
+	if (obj == null) { return; }
+	var tf:TextField = obj as TextField;
+	if (tf != null) {
+		tf.selectable = false;
+		tf.mouseEnabled = true;
+	}
+	obj.addEventListener(MouseEvent.MOUSE_OVER, onOver);
+	obj.addEventListener(MouseEvent.MOUSE_OUT, onOut);
+	obj.addEventListener(MouseEvent.CLICK, function(e:MouseEvent):void {
+		if (isClue) { collectClue(id); }
+		showPopup(TEST_TEXT);
+		if (extra != null) { extra(e); }
+	});
+}
+function navButton(obj:DisplayObject, target:String):void {
+	if (obj == null) { return; }
+	var tf:TextField = obj as TextField;
+	if (tf != null) {
+		tf.selectable = false;
+		tf.mouseEnabled = true;
+	}
+	obj.addEventListener(MouseEvent.MOUSE_OVER, onOver);
+	obj.addEventListener(MouseEvent.MOUSE_OUT, onOut);
+	obj.addEventListener(MouseEvent.CLICK, function(e:MouseEvent):void {
+		goScene(target);
+	});
+}
+
+// ---------------- 场景 / 结局切换 ----------------
+function goScene(labelName:String):void {
+	closePopup();
+	stopBasementTimer();
+	gotoAndStop(labelName);
+}
+function goEnding(kind:String):void {
+	closePopup();
+	stopBasementTimer();
+	gotoAndStop("ending_" + kind);
+}
+function judgeEnding():void {
+	if (keyClues >= CLUE_TRUE_END) {
+		goEnding("true");
+	} else {
+		goEnding("normal");
+	}
+}
+function delayCall(fn:Function, ms:int):void {
+	var t:Timer = new Timer(ms, 1);
+	t.addEventListener(TimerEvent.TIMER, function(e:TimerEvent):void { fn(); });
+	t.start();
+}
+
+// ---------------- 地下室倒计时 ----------------
+function startBasementTimer(seconds:int):void {
+	basementFramesLeft = seconds * FRAME_RATE;
+	basementTimerOn = true;
+}
+function stopBasementTimer():void {
+	basementTimerOn = false;
+}
+function onTick(e:Event):void {
+	if (basementTimerOn == false) { return; }
+	basementFramesLeft = basementFramesLeft - 1;
+	var tf:TextField = this["txt_timer"] as TextField;
+	if (tf != null) {
+		tf.text = "倒计时 " + Math.ceil(basementFramesLeft / FRAME_RATE) + " 秒";
+	}
+	if (basementFramesLeft <= 0) {
+		basementTimerOn = false;
+		goEnding("bad");
+	}
+}
+
+// ============================================================
+// 第 1 帧（标题）：初始化（弹窗监听仅安装一次；回到本帧即重开一局）
+// ============================================================
+stop();
+popup_mc.visible = false;
+
+if (this["_frameworkInit"] != true) {
+	this["_frameworkInit"] = true;
+
+	// 倒计时逐帧回调（是否运行由 basementTimerOn 控制）
+	this.addEventListener(Event.ENTER_FRAME, onTick);
+
+	var popText:TextField = popup_mc.txt_content as TextField;
+	if (popText != null) {
+		popText.wordWrap = true;
+		popText.selectable = false;
+	}
+	// 关闭按钮
+	var popClose:TextField = popup_mc.btn_close as TextField;
+	if (popClose != null) {
+		popClose.selectable = false;
+		popClose.addEventListener(MouseEvent.MOUSE_OVER, onOver);
+		popClose.addEventListener(MouseEvent.MOUSE_OUT, onOut);
+		popClose.addEventListener(MouseEvent.CLICK, function(e:MouseEvent):void { closePopup(); });
+	}
+	// 框外点击关闭
+	var popMask:MovieClip = popup_mc.hit_area as MovieClip;
+	if (popMask != null) {
+		popMask.addEventListener(MouseEvent.CLICK, function(e:MouseEvent):void { closePopup(); });
+	}
+}
+
+updateHUD();
+bindClick(btn_start_mc, "start", false, function(e:MouseEvent):void { goScene("vhs"); });
+
+              ]]></script>
+            </Actionscript>
+            <elements/>
+          </DOMFrame>
+          <DOMFrame index="1" duration="1" keyMode="9728">
+            <Actionscript>
+              <script name="动作代码层" type="actionscript3"><![CDATA[
+// ===== 第 2 帧 · 录像带开场（第一幕） =====
+stop();
+updateHUD();
+// 人物默认静止在常态帧（第1帧）
+protagonist_mc.gotoAndStop(1);
+scholar_mc.gotoAndStop(1);
+bindClick(tape_mc, "vhs_tape", true);
+bindClick(vhs_012_mc, "vhs_012", true);
+bindClick(vhs_014_mc, "vhs_014", true);
+bindClick(vhs_005_mc, "vhs_005", false);
+bindClick(vhs_009_mc, "vhs_009", false);
+bindClick(scholar_mc, "scholar_normal", false, function(e:MouseEvent):void {
+	// 点击学者：常态(第1帧) → 异化态(第2帧)；弹窗关闭后自动切回常态
+	playCharAction(scholar_mc, 2, 1);
+});
+bindClick(protagonist_mc, "protagonist", false, function(e:MouseEvent):void {
+	// 点击主角：常态(第1帧) → 点击态(第2帧)；弹窗关闭后自动切回常态
+	playCharAction(protagonist_mc, 2, 1);
+});
+navButton(btn_next, "store");
+              ]]></script>
+            </Actionscript>
+            <elements/>
+          </DOMFrame>
+          <DOMFrame index="2" duration="1" keyMode="9728">
+            <Actionscript>
+              <script name="动作代码层" type="actionscript3"><![CDATA[
+// ===== 第 3 帧 · 便利店内部（第二幕） =====
+stop();
+updateHUD();
+// 人物默认静止在常态帧（第1帧），不会自动循环播放
+aning_mc.gotoAndStop(1);
+chenyu_mc.gotoAndStop(1);
+cat_mc.gotoAndStop(1);
+bindClick(aning_mc, "aning", true, function(e:MouseEvent):void {
+	// 点击阿宁：常态(第1帧) → 点击态(第2帧)；弹窗关闭后立即切回常态
+	playCharAction(aning_mc, 2, 1);
+});
+bindClick(chenyu_mc, "chenyu", true, function(e:MouseEvent):void {
+	// 陈屿：常态(第1帧) / 异化态(第2帧)，点击才切换，弹窗关闭后立即切回常态
+	playCharAction(chenyu_mc, 2, 1);
+});
+bindClick(drawer_mc, "drawer", true);
+bindClick(notepage_mc, "notepage", true);
+bindClick(cat_mc, "cat_bonus", false, function(e:MouseEvent):void {
+	// 橘猫彩蛋：常态(熟睡，第1帧) → 醒来态(第2帧)；弹窗关闭后切回常态（不计数）
+	playCharAction(cat_mc, 2, 1);
+});
+navButton(btn_back, "vhs");
+navButton(btn_river, "river");
+navButton(btn_next, "warehouse");
+              ]]></script>
+            </Actionscript>
+            <elements/>
+          </DOMFrame>
+          <DOMFrame index="3" duration="1" keyMode="9728">
+            <Actionscript>
+              <script name="动作代码层" type="actionscript3"><![CDATA[
+// ===== 第 4 帧 · 仓库（地下室入口，前期上锁） =====
+stop();
+updateHUD();
+blackcoat_mc.gotoAndStop(1);
+bindClick(box_mc, "box", true);
+bindClick(blueprint_mc, "blueprint", true);
+bindClick(coat_mc, "coat", true);
+bindClick(blackcoat_mc, "blackcoat", false, function(e:MouseEvent):void {
+	// 点击黑衣人：常态(第1帧) → 背影态(第2帧)；弹窗关闭后立即切回常态
+	playCharAction(blackcoat_mc, 2, 1);
+});
+
+// 铁门：线索不足时锁住，达标后解锁并露出"进入地下室"按钮
+warehouseDoor_mc.gotoAndStop(keyClues >= CLUE_UNLOCK ? 2 : 1);
+warehouseDoor_mc.addEventListener(MouseEvent.MOUSE_OVER, onOver);
+warehouseDoor_mc.addEventListener(MouseEvent.MOUSE_OUT, onOut);
+warehouseDoor_mc.addEventListener(MouseEvent.CLICK, function(e:MouseEvent):void {
+	showPopup(TEST_TEXT);
+	if (keyClues >= CLUE_UNLOCK) {
+		warehouseDoor_mc.gotoAndStop(2);
+		btn_basement.visible = true;
+	} else {
+		btn_basement.visible = false;
+	}
+});
+btn_basement.visible = (keyClues >= CLUE_UNLOCK);
+navButton(btn_back, "store");
+navButton(btn_cluewall, "cluewall");
+navButton(btn_basement, "basement");
+              ]]></script>
+            </Actionscript>
+            <elements/>
+          </DOMFrame>
+          <DOMFrame index="4" duration="1" keyMode="9728">
+            <Actionscript>
+              <script name="动作代码层" type="actionscript3"><![CDATA[
+// ===== 第 5 帧 · 街道河道（第二幕调查） =====
+stop();
+updateHUD();
+// 河道场景：主角静止在手电常态（第3帧），不循环播放
+protagonist_mc.gotoAndStop(3);
+shadow_mc.gotoAndStop(1);
+bindClick(anchorphoto_mc, "anchor_photo", true);
+bindClick(photo_mc, "photo", true);
+bindClick(flashlight_mc, "flashlight", false);
+bindClick(shadow_mc, "shadow_entity", false);
+bindClick(protagonist_mc, "protagonist_river", false, function(e:MouseEvent):void {
+	// 点击主角：手电常态(第3帧) → 点击态(第2帧)；弹窗关闭后切回手电常态(第3帧)
+	playCharAction(protagonist_mc, 2, 3);
+});
+navButton(btn_back, "store");
+navButton(btn_cluewall, "cluewall");
+              ]]></script>
+            </Actionscript>
+            <elements/>
+          </DOMFrame>
+          <DOMFrame index="5" duration="1" keyMode="9728">
+            <Actionscript>
+              <script name="动作代码层" type="actionscript3"><![CDATA[
+// ===== 第 6 帧 · 线索墙（每晚总结） =====
+stop();
+updateHUD();
+bindClick(clueBoard_mc, "clue_board", false);
+btn_basement.visible = (keyClues >= CLUE_UNLOCK);
+navButton(btn_back, "store");
+navButton(btn_warehouse, "warehouse");
+navButton(btn_basement, "basement");
+              ]]></script>
+            </Actionscript>
+            <elements/>
+          </DOMFrame>
+          <DOMFrame index="6" duration="1" keyMode="9728">
+            <Actionscript>
+              <script name="动作代码层" type="actionscript3"><![CDATA[
+// ===== 第 7 帧 · 地下室终局 =====
+stop();
+updateHUD();
+startBasementTimer(BASEMENT_SECONDS);   // 超时 → 坏结局
+bindClick(devicePanel_mc, "device_panel", false);
+bindClick(device_mc, "device_core", false, function(e:MouseEvent):void {
+	// 终局操作错误：直接扑向装置 → 被装置扭曲（坏结局）
+	delayCall(function():void { goEnding("bad"); }, 1200);
+});
+bindClick(switch_mc, "switch", false, function(e:MouseEvent):void {
+	// 终局正确操作：按下开关 → 按线索数判定 真结局 / 普通结局
+	delayCall(judgeEnding, 1200);
+});
+navButton(btn_up, "warehouse");
+              ]]></script>
+            </Actionscript>
+            <elements/>
+          </DOMFrame>
+          <DOMFrame index="7" duration="1" keyMode="9728">
+            <Actionscript>
+              <script name="动作代码层" type="actionscript3"><![CDATA[
+// ===== 第 8 帧 · 真结局（关掉装置） =====
+stop();
+updateHUD();
+navButton(btn_restart, "title");
+              ]]></script>
+            </Actionscript>
+            <elements/>
+          </DOMFrame>
+          <DOMFrame index="8" duration="1" keyMode="9728">
+            <Actionscript>
+              <script name="动作代码层" type="actionscript3"><![CDATA[
+// ===== 第 9 帧 · 普通结局（调查失败） =====
+stop();
+updateHUD();
+navButton(btn_restart, "title");
+              ]]></script>
+            </Actionscript>
+            <elements/>
+          </DOMFrame>
+          <DOMFrame index="9" duration="1" keyMode="9728">
+            <Actionscript>
+              <script name="动作代码层" type="actionscript3"><![CDATA[
+// ===== 第 10 帧 · 坏结局（被装置扭曲 / 超时） =====
+stop();
+updateHUD();
+navButton(btn_restart, "title");
+              ]]></script>
+            </Actionscript>
+            <elements/>
+          </DOMFrame>
+        </frames>
+      </DOMLayer>
+      <DOMLayer name="帧标签层" color="#9999FF" autoNamed="false">
+        <frames>
+          <DOMFrame index="0" duration="1" keyMode="9728" name="title" labelType="name">
+            <elements/>
+          </DOMFrame>
+          <DOMFrame index="1" duration="1" keyMode="9728" name="vhs" labelType="name">
+            <elements/>
+          </DOMFrame>
+          <DOMFrame index="2" duration="1" keyMode="9728" name="store" labelType="name">
+            <elements/>
+          </DOMFrame>
+          <DOMFrame index="3" duration="1" keyMode="9728" name="warehouse" labelType="name">
+            <elements/>
+          </DOMFrame>
+          <DOMFrame index="4" duration="1" keyMode="9728" name="river" labelType="name">
+            <elements/>
+          </DOMFrame>
+          <DOMFrame index="5" duration="1" keyMode="9728" name="cluewall" labelType="name">
+            <elements/>
+          </DOMFrame>
+          <DOMFrame index="6" duration="1" keyMode="9728" name="basement" labelType="name">
+            <elements/>
+          </DOMFrame>
+          <DOMFrame index="7" duration="1" keyMode="9728" name="ending_true" labelType="name">
+            <elements/>
+          </DOMFrame>
+          <DOMFrame index="8" duration="1" keyMode="9728" name="ending_normal" labelType="name">
+            <elements/>
+          </DOMFrame>
+          <DOMFrame index="9" duration="1" keyMode="9728" name="ending_bad" labelType="name">
+            <elements/>
+          </DOMFrame>
+        </frames>
+      </DOMLayer>
+      <DOMLayer name="弹窗层" color="#FF800A" autoNamed="false">
+        <frames>
+          <DOMFrame index="0" duration="10" keyMode="9728">
+            <elements>
+      <DOMDynamicText name="txt_cluecount" width="330" height="34" lineType="singleLine">
+        <matrix><Matrix tx="24" ty="14"/></matrix>
+        <textRuns>
+          <DOMTextRun>
+            <characters>线索 0 / 12</characters>
+            <textAttrs>
+              <DOMTextAttrs alignment="left" aliasText="false" lineHeight="30" size="22" bitmapSize="440" face="SimSun" fillColor="#7FE3D6"/>
+            </textAttrs>
+          </DOMTextRun>
+        </textRuns>
+      </DOMDynamicText>
+      <DOMDynamicText name="txt_hint" width="620" height="30" lineType="singleLine">
+        <matrix><Matrix tx="24" ty="52"/></matrix>
+        <textRuns>
+          <DOMTextRun>
+            <characters>线索不足，继续在便利店 / 仓库 / 河道调查</characters>
+            <textAttrs>
+              <DOMTextAttrs alignment="left" aliasText="false" lineHeight="24" size="18" bitmapSize="360" face="SimSun" fillColor="#C9D6D4"/>
+            </textAttrs>
+          </DOMTextRun>
+        </textRuns>
+      </DOMDynamicText>
+      <DOMSymbolInstance name="popup_mc" libraryItemName="弹窗" symbolType="movie clip">
+        <matrix>
+          <Matrix a="1" b="0" c="0" d="1" tx="0" ty="0"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+            </elements>
+          </DOMFrame>
+        </frames>
+      </DOMLayer>
+      <DOMLayer name="交互物品层" color="#00A0FF" autoNamed="false">
+        <frames>
+          <DOMFrame index="0" duration="1" keyMode="9728">
+            <elements>
+      <DOMSymbolInstance name="btn_start_mc" libraryItemName="标题开始按钮" symbolType="movie clip">
+        <matrix>
+          <Matrix a="1" b="0" c="0" d="1" tx="0" ty="0"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+            </elements>
+          </DOMFrame>
+          <DOMFrame index="1" duration="1" keyMode="9728">
+            <elements>
+      <DOMSymbolInstance name="vhs_005_mc" libraryItemName="录像第005帧" symbolType="movie clip">
+        <matrix>
+          <Matrix a="0.23" b="0" c="0" d="0.23" tx="40" ty="568"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+      <DOMSymbolInstance name="vhs_009_mc" libraryItemName="录像第009帧" symbolType="movie clip">
+        <matrix>
+          <Matrix a="0.23" b="0" c="0" d="0.23" tx="272" ty="568"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+      <DOMSymbolInstance name="vhs_012_mc" libraryItemName="录像第012帧" symbolType="movie clip">
+        <matrix>
+          <Matrix a="0.23" b="0" c="0" d="0.23" tx="504" ty="568"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+      <DOMSymbolInstance name="vhs_014_mc" libraryItemName="录像第014帧" symbolType="movie clip">
+        <matrix>
+          <Matrix a="0.23" b="0" c="0" d="0.23" tx="736" ty="568"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+      <DOMSymbolInstance name="tape_mc" libraryItemName="录像带" symbolType="movie clip">
+        <matrix>
+          <Matrix a="0.33" b="0" c="0" d="0.33" tx="985" ty="570"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+      <DOMDynamicText name="btn_next" width="290" height="34" lineType="singleLine">
+        <matrix><Matrix tx="950" ty="14"/></matrix>
+        <textRuns>
+          <DOMTextRun>
+            <characters>进入便利店</characters>
+            <textAttrs>
+              <DOMTextAttrs alignment="center" aliasText="false" lineHeight="30" size="22" bitmapSize="440" face="SimSun" fillColor="#F2F7F6"/>
+            </textAttrs>
+          </DOMTextRun>
+        </textRuns>
+      </DOMDynamicText>
+            </elements>
+          </DOMFrame>
+          <DOMFrame index="2" duration="1" keyMode="9728">
+            <elements>
+      <DOMSymbolInstance name="notepage_mc" libraryItemName="旧笔记" symbolType="movie clip">
+        <matrix>
+          <Matrix a="0.32" b="0" c="0" d="0.32" tx="60" ty="100"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+      <DOMSymbolInstance name="drawer_mc" libraryItemName="抽屉" symbolType="movie clip">
+        <matrix>
+          <Matrix a="0.34" b="0" c="0" d="0.34" tx="50" ty="360"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+      <DOMDynamicText name="btn_back" width="220" height="34" lineType="singleLine">
+        <matrix><Matrix tx="380" ty="14"/></matrix>
+        <textRuns>
+          <DOMTextRun>
+            <characters>返回：录像带</characters>
+            <textAttrs>
+              <DOMTextAttrs alignment="center" aliasText="false" lineHeight="30" size="22" bitmapSize="440" face="SimSun" fillColor="#F2F7F6"/>
+            </textAttrs>
+          </DOMTextRun>
+        </textRuns>
+      </DOMDynamicText>
+      <DOMDynamicText name="btn_river" width="230" height="34" lineType="singleLine">
+        <matrix><Matrix tx="610" ty="14"/></matrix>
+        <textRuns>
+          <DOMTextRun>
+            <characters>去街道河道</characters>
+            <textAttrs>
+              <DOMTextAttrs alignment="center" aliasText="false" lineHeight="30" size="22" bitmapSize="440" face="SimSun" fillColor="#F2F7F6"/>
+            </textAttrs>
+          </DOMTextRun>
+        </textRuns>
+      </DOMDynamicText>
+      <DOMDynamicText name="btn_next" width="180" height="34" lineType="singleLine">
+        <matrix><Matrix tx="860" ty="14"/></matrix>
+        <textRuns>
+          <DOMTextRun>
+            <characters>去仓库</characters>
+            <textAttrs>
+              <DOMTextAttrs alignment="center" aliasText="false" lineHeight="30" size="22" bitmapSize="440" face="SimSun" fillColor="#F2F7F6"/>
+            </textAttrs>
+          </DOMTextRun>
+        </textRuns>
+      </DOMDynamicText>
+            </elements>
+          </DOMFrame>
+          <DOMFrame index="3" duration="1" keyMode="9728">
+            <elements>
+      <DOMSymbolInstance name="warehouseDoor_mc" libraryItemName="仓库铁门" symbolType="movie clip">
+        <matrix>
+          <Matrix a="0.55" b="0" c="0" d="0.55" tx="110" ty="240"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+      <DOMSymbolInstance name="stairs_mc" libraryItemName="地下室楼梯" symbolType="movie clip">
+        <matrix>
+          <Matrix a="0.42" b="0" c="0" d="0.42" tx="360" ty="330"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+      <DOMSymbolInstance name="blueprint_mc" libraryItemName="装置结构图" symbolType="movie clip">
+        <matrix>
+          <Matrix a="0.3" b="0" c="0" d="0.3" tx="620" ty="220"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+      <DOMSymbolInstance name="box_mc" libraryItemName="纸箱" symbolType="movie clip">
+        <matrix>
+          <Matrix a="0.4" b="0" c="0" d="0.4" tx="600" ty="500"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+      <DOMSymbolInstance name="coat_mc" libraryItemName="黑外套" symbolType="movie clip">
+        <matrix>
+          <Matrix a="0.3" b="0" c="0" d="0.3" tx="860" ty="430"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+      <DOMDynamicText name="btn_back" width="210" height="34" lineType="singleLine">
+        <matrix><Matrix tx="380" ty="14"/></matrix>
+        <textRuns>
+          <DOMTextRun>
+            <characters>返回：便利店</characters>
+            <textAttrs>
+              <DOMTextAttrs alignment="center" aliasText="false" lineHeight="30" size="22" bitmapSize="440" face="SimSun" fillColor="#F2F7F6"/>
+            </textAttrs>
+          </DOMTextRun>
+        </textRuns>
+      </DOMDynamicText>
+      <DOMDynamicText name="btn_cluewall" width="200" height="34" lineType="singleLine">
+        <matrix><Matrix tx="600" ty="14"/></matrix>
+        <textRuns>
+          <DOMTextRun>
+            <characters>去线索墙</characters>
+            <textAttrs>
+              <DOMTextAttrs alignment="center" aliasText="false" lineHeight="30" size="22" bitmapSize="440" face="SimSun" fillColor="#F2F7F6"/>
+            </textAttrs>
+          </DOMTextRun>
+        </textRuns>
+      </DOMDynamicText>
+      <DOMDynamicText name="btn_basement" width="240" height="34" lineType="singleLine">
+        <matrix><Matrix tx="810" ty="14"/></matrix>
+        <textRuns>
+          <DOMTextRun>
+            <characters>进入地下室</characters>
+            <textAttrs>
+              <DOMTextAttrs alignment="center" aliasText="false" lineHeight="30" size="22" bitmapSize="440" face="SimSun" fillColor="#F2F7F6"/>
+            </textAttrs>
+          </DOMTextRun>
+        </textRuns>
+      </DOMDynamicText>
+            </elements>
+          </DOMFrame>
+          <DOMFrame index="4" duration="1" keyMode="9728">
+            <elements>
+      <DOMSymbolInstance name="anchorphoto_mc" libraryItemName="路牌对照照" symbolType="movie clip">
+        <matrix>
+          <Matrix a="0.32" b="0" c="0" d="0.32" tx="70" ty="540"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+      <DOMSymbolInstance name="photo_mc" libraryItemName="父子旧照" symbolType="movie clip">
+        <matrix>
+          <Matrix a="0.3" b="0" c="0" d="0.3" tx="380" ty="540"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+      <DOMSymbolInstance name="flashlight_mc" libraryItemName="手电筒" symbolType="movie clip">
+        <matrix>
+          <Matrix a="0.35" b="0" c="0" d="0.35" tx="560" ty="600"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+      <DOMDynamicText name="btn_back" width="210" height="34" lineType="singleLine">
+        <matrix><Matrix tx="380" ty="14"/></matrix>
+        <textRuns>
+          <DOMTextRun>
+            <characters>返回：便利店</characters>
+            <textAttrs>
+              <DOMTextAttrs alignment="center" aliasText="false" lineHeight="30" size="22" bitmapSize="440" face="SimSun" fillColor="#F2F7F6"/>
+            </textAttrs>
+          </DOMTextRun>
+        </textRuns>
+      </DOMDynamicText>
+      <DOMDynamicText name="btn_cluewall" width="200" height="34" lineType="singleLine">
+        <matrix><Matrix tx="600" ty="14"/></matrix>
+        <textRuns>
+          <DOMTextRun>
+            <characters>去线索墙</characters>
+            <textAttrs>
+              <DOMTextAttrs alignment="center" aliasText="false" lineHeight="30" size="22" bitmapSize="440" face="SimSun" fillColor="#F2F7F6"/>
+            </textAttrs>
+          </DOMTextRun>
+        </textRuns>
+      </DOMDynamicText>
+            </elements>
+          </DOMFrame>
+          <DOMFrame index="5" duration="1" keyMode="9728">
+            <elements>
+      <DOMSymbolInstance name="clueBoard_mc" libraryItemName="线索墙图钉" symbolType="movie clip">
+        <matrix>
+          <Matrix a="0.62" b="0" c="0" d="0.62" tx="60" ty="110"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+      <DOMSymbolInstance name="clueHUD_mc" libraryItemName="线索栏" symbolType="movie clip">
+        <matrix>
+          <Matrix a="0.6" b="0" c="0" d="0.6" tx="900" ty="110"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+      <DOMDynamicText name="btn_back" width="160" height="34" lineType="singleLine">
+        <matrix><Matrix tx="380" ty="14"/></matrix>
+        <textRuns>
+          <DOMTextRun>
+            <characters>返回</characters>
+            <textAttrs>
+              <DOMTextAttrs alignment="center" aliasText="false" lineHeight="30" size="22" bitmapSize="440" face="SimSun" fillColor="#F2F7F6"/>
+            </textAttrs>
+          </DOMTextRun>
+        </textRuns>
+      </DOMDynamicText>
+      <DOMDynamicText name="btn_warehouse" width="180" height="34" lineType="singleLine">
+        <matrix><Matrix tx="560" ty="14"/></matrix>
+        <textRuns>
+          <DOMTextRun>
+            <characters>去仓库</characters>
+            <textAttrs>
+              <DOMTextAttrs alignment="center" aliasText="false" lineHeight="30" size="22" bitmapSize="440" face="SimSun" fillColor="#F2F7F6"/>
+            </textAttrs>
+          </DOMTextRun>
+        </textRuns>
+      </DOMDynamicText>
+      <DOMDynamicText name="btn_basement" width="240" height="34" lineType="singleLine">
+        <matrix><Matrix tx="760" ty="14"/></matrix>
+        <textRuns>
+          <DOMTextRun>
+            <characters>进入地下室</characters>
+            <textAttrs>
+              <DOMTextAttrs alignment="center" aliasText="false" lineHeight="30" size="22" bitmapSize="440" face="SimSun" fillColor="#F2F7F6"/>
+            </textAttrs>
+          </DOMTextRun>
+        </textRuns>
+      </DOMDynamicText>
+            </elements>
+          </DOMFrame>
+          <DOMFrame index="6" duration="1" keyMode="9728">
+            <elements>
+      <DOMSymbolInstance name="device_mc" libraryItemName="装置核心" symbolType="movie clip">
+        <matrix>
+          <Matrix a="0.7" b="0" c="0" d="0.7" tx="450" ty="150"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+      <DOMSymbolInstance name="devicePanel_mc" libraryItemName="装置操作面板" symbolType="movie clip">
+        <matrix>
+          <Matrix a="0.4" b="0" c="0" d="0.4" tx="60" ty="470"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+      <DOMSymbolInstance name="switch_mc" libraryItemName="开关" symbolType="movie clip">
+        <matrix>
+          <Matrix a="0.45" b="0" c="0" d="0.45" tx="900" ty="520"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+      <DOMSymbolInstance name="timerHUD_mc" libraryItemName="倒计时面板" symbolType="movie clip">
+        <matrix>
+          <Matrix a="0.5" b="0" c="0" d="0.5" tx="1050" ty="100"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+      <DOMDynamicText name="txt_timer" width="172" height="34" lineType="singleLine">
+        <matrix><Matrix tx="1064" ty="196"/></matrix>
+        <textRuns>
+          <DOMTextRun>
+            <characters>倒计时 30 秒</characters>
+            <textAttrs>
+              <DOMTextAttrs alignment="center" aliasText="false" lineHeight="32" size="24" bitmapSize="480" face="SimSun" fillColor="#FFD9A0"/>
+            </textAttrs>
+          </DOMTextRun>
+        </textRuns>
+      </DOMDynamicText>
+      <DOMDynamicText name="btn_up" width="220" height="34" lineType="singleLine">
+        <matrix><Matrix tx="380" ty="14"/></matrix>
+        <textRuns>
+          <DOMTextRun>
+            <characters>返回仓库</characters>
+            <textAttrs>
+              <DOMTextAttrs alignment="center" aliasText="false" lineHeight="30" size="22" bitmapSize="440" face="SimSun" fillColor="#F2F7F6"/>
+            </textAttrs>
+          </DOMTextRun>
+        </textRuns>
+      </DOMDynamicText>
+            </elements>
+          </DOMFrame>
+          <DOMFrame index="7" duration="1" keyMode="9728">
+            <elements>
+      <DOMDynamicText name="txt_ending" width="600" height="56" lineType="singleLine">
+        <matrix><Matrix tx="340" ty="90"/></matrix>
+        <textRuns>
+          <DOMTextRun>
+            <characters>结局 A：关掉装置（真结局）</characters>
+            <textAttrs>
+              <DOMTextAttrs alignment="center" aliasText="false" lineHeight="46" size="34" bitmapSize="680" face="SimSun" fillColor="#8FE8D9"/>
+            </textAttrs>
+          </DOMTextRun>
+        </textRuns>
+      </DOMDynamicText>
+      <DOMDynamicText name="btn_restart" width="240" height="34" lineType="singleLine">
+        <matrix><Matrix tx="520" ty="14"/></matrix>
+        <textRuns>
+          <DOMTextRun>
+            <characters>返回标题</characters>
+            <textAttrs>
+              <DOMTextAttrs alignment="center" aliasText="false" lineHeight="30" size="22" bitmapSize="440" face="SimSun" fillColor="#F2F7F6"/>
+            </textAttrs>
+          </DOMTextRun>
+        </textRuns>
+      </DOMDynamicText>
+            </elements>
+          </DOMFrame>
+          <DOMFrame index="8" duration="1" keyMode="9728">
+            <elements>
+      <DOMDynamicText name="txt_ending" width="600" height="56" lineType="singleLine">
+        <matrix><Matrix tx="340" ty="90"/></matrix>
+        <textRuns>
+          <DOMTextRun>
+            <characters>结局 B：调查失败（普通结局）</characters>
+            <textAttrs>
+              <DOMTextAttrs alignment="center" aliasText="false" lineHeight="46" size="34" bitmapSize="680" face="SimSun" fillColor="#F0DCB4"/>
+            </textAttrs>
+          </DOMTextRun>
+        </textRuns>
+      </DOMDynamicText>
+      <DOMDynamicText name="btn_restart" width="240" height="34" lineType="singleLine">
+        <matrix><Matrix tx="520" ty="14"/></matrix>
+        <textRuns>
+          <DOMTextRun>
+            <characters>返回标题</characters>
+            <textAttrs>
+              <DOMTextAttrs alignment="center" aliasText="false" lineHeight="30" size="22" bitmapSize="440" face="SimSun" fillColor="#F2F7F6"/>
+            </textAttrs>
+          </DOMTextRun>
+        </textRuns>
+      </DOMDynamicText>
+            </elements>
+          </DOMFrame>
+          <DOMFrame index="9" duration="1" keyMode="9728">
+            <elements>
+      <DOMDynamicText name="txt_ending" width="600" height="56" lineType="singleLine">
+        <matrix><Matrix tx="340" ty="90"/></matrix>
+        <textRuns>
+          <DOMTextRun>
+            <characters>结局 C：被装置扭曲（坏结局）</characters>
+            <textAttrs>
+              <DOMTextAttrs alignment="center" aliasText="false" lineHeight="46" size="34" bitmapSize="680" face="SimSun" fillColor="#FFB4B4"/>
+            </textAttrs>
+          </DOMTextRun>
+        </textRuns>
+      </DOMDynamicText>
+      <DOMDynamicText name="btn_restart" width="240" height="34" lineType="singleLine">
+        <matrix><Matrix tx="520" ty="14"/></matrix>
+        <textRuns>
+          <DOMTextRun>
+            <characters>返回标题</characters>
+            <textAttrs>
+              <DOMTextAttrs alignment="center" aliasText="false" lineHeight="30" size="22" bitmapSize="440" face="SimSun" fillColor="#F2F7F6"/>
+            </textAttrs>
+          </DOMTextRun>
+        </textRuns>
+      </DOMDynamicText>
+            </elements>
+          </DOMFrame>
+        </frames>
+      </DOMLayer>
+      <DOMLayer name="角色元件层" color="#00C000" autoNamed="false">
+        <frames>
+          <DOMFrame index="0" duration="1" keyMode="9728">
+            <elements/>
+          </DOMFrame>
+          <DOMFrame index="1" duration="1" keyMode="9728">
+            <elements>
+      <DOMSymbolInstance name="protagonist_mc" libraryItemName="角色_主角" symbolType="movie clip">
+        <matrix>
+          <Matrix a="0.58" b="0" c="0" d="0.58" tx="80" ty="90"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+      <DOMSymbolInstance name="scholar_mc" libraryItemName="角色_学者" symbolType="movie clip">
+        <matrix>
+          <Matrix a="0.58" b="0" c="0" d="0.58" tx="700" ty="90"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+            </elements>
+          </DOMFrame>
+          <DOMFrame index="2" duration="1" keyMode="9728">
+            <elements>
+      <DOMSymbolInstance name="chenyu_mc" libraryItemName="角色_陈屿" symbolType="movie clip">
+        <matrix>
+          <Matrix a="0.55" b="0" c="0" d="0.55" tx="560" ty="240"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+      <DOMSymbolInstance name="aning_mc" libraryItemName="角色_阿宁" symbolType="movie clip">
+        <matrix>
+          <Matrix a="0.55" b="0" c="0" d="0.55" tx="880" ty="230"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+      <DOMSymbolInstance name="cat_mc" libraryItemName="角色_橘猫" symbolType="movie clip">
+        <matrix>
+          <Matrix a="0.5" b="0" c="0" d="0.5" tx="330" ty="510"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+            </elements>
+          </DOMFrame>
+          <DOMFrame index="3" duration="1" keyMode="9728">
+            <elements>
+      <DOMSymbolInstance name="blackcoat_mc" libraryItemName="角色_黑衣人" symbolType="movie clip">
+        <matrix>
+          <Matrix a="0.5" b="0" c="0" d="0.5" tx="1010" ty="240"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+            </elements>
+          </DOMFrame>
+          <DOMFrame index="4" duration="1" keyMode="9728">
+            <elements>
+      <DOMSymbolInstance name="protagonist_mc" libraryItemName="角色_主角" symbolType="movie clip">
+        <matrix>
+          <Matrix a="0.58" b="0" c="0" d="0.58" tx="120" ty="140"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+      <DOMSymbolInstance name="shadow_mc" libraryItemName="角色_黑影" symbolType="movie clip">
+        <matrix>
+          <Matrix a="0.5" b="0" c="0" d="0.5" tx="900" ty="200"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+            </elements>
+          </DOMFrame>
+          <DOMFrame index="5" duration="5" keyMode="9728">
+            <elements/>
+          </DOMFrame>
+        </frames>
+      </DOMLayer>
+      <DOMLayer name="背景层" color="#8C8C8C" autoNamed="false">
+        <frames>
+          <DOMFrame index="0" duration="1" keyMode="9728">
+            <elements>
+      <DOMBitmapInstance libraryItemName="场景_夜晚店门口.png">
+        <matrix>
+          <Matrix a="1" b="0" c="0" d="1" tx="0" ty="0"/>
+        </matrix>
+      </DOMBitmapInstance>
+            </elements>
+          </DOMFrame>
+          <DOMFrame index="1" duration="1" keyMode="9728">
+            <elements>
+      <DOMBitmapInstance libraryItemName="场景_录像带店门口.png">
+        <matrix>
+          <Matrix a="1" b="0" c="0" d="1" tx="0" ty="0"/>
+        </matrix>
+      </DOMBitmapInstance>
+      <DOMSymbolInstance name="fx_tape_mc" libraryItemName="特效_扫描线" symbolType="movie clip">
+        <matrix>
+          <Matrix a="1" b="0" c="0" d="1" tx="0" ty="0"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+            </elements>
+          </DOMFrame>
+          <DOMFrame index="2" duration="1" keyMode="9728">
+            <elements>
+      <DOMBitmapInstance libraryItemName="场景_便利店内部.png">
+        <matrix>
+          <Matrix a="1" b="0" c="0" d="1" tx="0" ty="0"/>
+        </matrix>
+      </DOMBitmapInstance>
+            </elements>
+          </DOMFrame>
+          <DOMFrame index="3" duration="1" keyMode="9728">
+            <elements>
+      <DOMBitmapInstance libraryItemName="场景_仓库.png">
+        <matrix>
+          <Matrix a="1" b="0" c="0" d="1" tx="0" ty="0"/>
+        </matrix>
+      </DOMBitmapInstance>
+            </elements>
+          </DOMFrame>
+          <DOMFrame index="4" duration="1" keyMode="9728">
+            <elements>
+      <DOMBitmapInstance libraryItemName="场景_河道现在.png">
+        <matrix>
+          <Matrix a="1" b="0" c="0" d="1" tx="0" ty="0"/>
+        </matrix>
+      </DOMBitmapInstance>
+      <DOMSymbolInstance name="fx_fog_mc" libraryItemName="特效_灰雾" symbolType="movie clip">
+        <matrix>
+          <Matrix a="1" b="0" c="0" d="1" tx="0" ty="0"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+            </elements>
+          </DOMFrame>
+          <DOMFrame index="5" duration="1" keyMode="9728">
+            <elements>
+      <DOMBitmapInstance libraryItemName="场景_线索墙.png">
+        <matrix>
+          <Matrix a="1" b="0" c="0" d="1" tx="0" ty="0"/>
+        </matrix>
+      </DOMBitmapInstance>
+            </elements>
+          </DOMFrame>
+          <DOMFrame index="6" duration="1" keyMode="9728">
+            <elements>
+      <DOMBitmapInstance libraryItemName="场景_地下室装置.png">
+        <matrix>
+          <Matrix a="1" b="0" c="0" d="1" tx="0" ty="0"/>
+        </matrix>
+      </DOMBitmapInstance>
+      <DOMSymbolInstance name="fx_core_mc" libraryItemName="特效_核心辉光" symbolType="movie clip">
+        <matrix>
+          <Matrix a="0.85" b="0" c="0" d="0.85" tx="370" ty="110"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+            </elements>
+          </DOMFrame>
+          <DOMFrame index="7" duration="1" keyMode="9728">
+            <elements>
+      <DOMBitmapInstance libraryItemName="场景_地下室装置关闭.png">
+        <matrix>
+          <Matrix a="1" b="0" c="0" d="1" tx="0" ty="0"/>
+        </matrix>
+      </DOMBitmapInstance>
+            </elements>
+          </DOMFrame>
+          <DOMFrame index="8" duration="1" keyMode="9728">
+            <elements>
+      <DOMBitmapInstance libraryItemName="场景_深夜书桌.png">
+        <matrix>
+          <Matrix a="1" b="0" c="0" d="1" tx="0" ty="0"/>
+        </matrix>
+      </DOMBitmapInstance>
+            </elements>
+          </DOMFrame>
+          <DOMFrame index="9" duration="1" keyMode="9728">
+            <elements>
+      <DOMBitmapInstance libraryItemName="场景_灰雾世界.png">
+        <matrix>
+          <Matrix a="1" b="0" c="0" d="1" tx="0" ty="0"/>
+        </matrix>
+      </DOMBitmapInstance>
+      <DOMSymbolInstance name="fx_swallow_mc" libraryItemName="特效_卷入" symbolType="movie clip">
+        <matrix>
+          <Matrix a="1" b="0" c="0" d="1" tx="0" ty="0"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+            </elements>
+          </DOMFrame>
+        </frames>
+      </DOMLayer>
+      </layers>
+    </DOMTimeline>
+  </timelines>
+  <scripts/>
+  <PrinterSettings/>
+</DOMDocument>

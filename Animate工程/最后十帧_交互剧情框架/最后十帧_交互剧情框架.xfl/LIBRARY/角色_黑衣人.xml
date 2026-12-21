@@ -1,0 +1,41 @@
+<DOMSymbolItem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://ns.adobe.com/xfl/2008/" name="角色_黑衣人" itemID="4f3c0000-00000054" lastModified="1765000000">
+  <timeline>
+    <DOMTimeline name="角色_黑衣人">
+      <layers>
+        <DOMLayer name="状态帧" color="#4FFF4F" current="true" isSelected="true" autoNamed="false">
+          <frames>
+          <DOMFrame index="0" duration="1" keyMode="9728" name="常态" labelType="name">
+            <Actionscript>
+              <script name="动作代码层" type="actionscript3"><![CDATA[
+stop();
+              ]]></script>
+            </Actionscript>
+            <elements>
+      <DOMSymbolInstance name="state_0" libraryItemName="黑衣人_常态" symbolType="movie clip">
+        <matrix>
+          <Matrix a="1" b="0" c="0" d="1" tx="0" ty="0"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+            </elements>
+          </DOMFrame>
+          <DOMFrame index="1" duration="1" keyMode="9728" name="背影态" labelType="name">
+            <elements>
+      <DOMSymbolInstance name="state_1" libraryItemName="黑衣人_背影态" symbolType="movie clip">
+        <matrix>
+          <Matrix a="1" b="0" c="0" d="1" tx="0" ty="0"/>
+        </matrix>
+      <transformationPoint>
+        <Point x="0" y="0"/>
+      </transformationPoint>
+      </DOMSymbolInstance>
+            </elements>
+          </DOMFrame>
+          </frames>
+        </DOMLayer>
+      </layers>
+    </DOMTimeline>
+  </timeline>
+</DOMSymbolItem>
