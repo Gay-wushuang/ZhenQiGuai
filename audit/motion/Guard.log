@@ -1,0 +1,36 @@
+VIEW title - 0 1 0
+ACTION 1 2027 begin
+VIEW find - 0 1 0
+BLOCKED move
+ACTION 2 2734 move
+VIEW find - 0 1 0
+BLOCKED takeTape
+ACTION 3 3442 takeTape
+VIEW desk - 1 1 0
+ACTION 4 4150 insert
+VIEW video - 1 1 0
+ACTION 5 4858 play
+VIEW video - 1 1 0
+ACTION 6 5566 next
+VIEW video - 1 2 0
+ACTION 7 6274 visit
+VIEW store - 1 2 0
+BLOCKED ask
+ACTION 8 6986 hover_ask
+TIP 向阿宁出示证据
+ACTION 9 7694 out_ask
+TIP
+ACTION 10 8402 hover_stock
+TIP 进仓库
+ACTION 11 9110 stock
+VIEW stock - 1 2 0
+BLOCKED note
+ACTION 12 9818 hover_door
+TIP 查看铁门上的锁
+ACTION 13 10526 out_door
+TIP
+ACTION 14 11234 hover_ring
+TIP 拾取弧形残件
+ACTION 15 11942 out_ring
+TIP
+FINISH 12651

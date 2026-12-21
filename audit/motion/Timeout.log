@@ -1,0 +1,92 @@
+﻿VIEW title - 0 1 0
+ACTION 1 1772 begin
+VIEW find - 0 1 0
+ACTION 2 2231 move
+VIEW find - 0 1 0
+ACTION 3 2691 takeTape
+VIEW desk - 1 1 0
+ACTION 4 3147 insert
+VIEW video - 1 1 0
+ACTION 5 3608 play
+VIEW video - 1 1 0
+ACTION 6 4064 seek4
+VIEW video - 1 4 0
+ACTION 7 4524 face
+VIEW video - 2 4 0
+ACTION 8 4984 seek12
+VIEW video - 2 12 0
+ACTION 9 5440 shape
+VIEW video - 3 12 0
+ACTION 10 5900 seek14
+VIEW video - 3 14 0
+ACTION 11 6356 shape
+VIEW video - 4 14 0
+ACTION 12 6816 visit
+VIEW store - 4 14 0
+ACTION 13 7272 ask
+VIEW store ask 4 14 0
+ACTION 14 7732 askFace
+VIEW store ask 5 14 0
+ACTION 15 8189 askShadow
+VIEW store ask 6 14 0
+ACTION 16 8648 close
+VIEW store - 6 14 0
+ACTION 17 9108 stock
+VIEW stock - 6 14 0
+ACTION 18 9564 note
+VIEW stock note 7 14 0
+ACTION 19 10024 close
+VIEW stock - 7 14 0
+ACTION 20 10484 photo
+VIEW stock photo 8 14 0
+ACTION 21 10940 close
+VIEW stock - 8 14 0
+ACTION 22 11400 ring
+VIEW stock - 9 14 0
+ACTION 23 11859 shop
+VIEW store - 9 14 0
+ACTION 24 12316 street
+VIEW street - 9 14 0
+ACTION 25 12772 compare
+VIEW compare - 9 14 0
+ACTION 26 13232 old_tree
+VIEW compare - 9 14 0
+ACTION 27 13691 now_tree
+VIEW compare - 9 14 0
+ACTION 28 14148 old_sign
+VIEW compare - 9 14 0
+ACTION 29 14608 now_sign
+VIEW compare - 10 14 0
+ACTION 30 15064 street
+VIEW street - 10 14 0
+ACTION 31 15524 warn
+VIEW street - 11 14 0
+ACTION 32 15984 shop
+VIEW store - 11 14 0
+ACTION 33 16440 board
+VIEW board - 11 14 0
+ACTION 34 16900 pair_family
+VIEW board - 11 14 0
+ACTION 35 17357 pair_photo
+VIEW board - 12 14 0
+ACTION 36 17816 stock
+VIEW stock - 12 14 0
+ACTION 37 18272 door
+VIEW lab - 12 14 0
+ACTION 38 18732 touch
+VIEW lab - 12 14 0
+ACTION 39 19192 touch
+VIEW lab - 13 14 0
+ACTION 40 19648 console
+VIEW lab commit 13 14 0
+ACTION 41 20108 link
+VIEW panel - 13 14 0
+ACTION 42 20564 TIMEOUT
+VIEW fog - 13 14 0
+ACTION 43 67232 coat
+VIEW black - 13 14 0
+ACTION 44 67692 WAIT
+ACTION 45 68148 WAIT
+VIEW bad - 13 14 0
+ACTION 46 68608 WAIT
+FINISH 69064

@@ -60,7 +60,7 @@
 新11,断裂铜环残件,art/03_props/prop_device_fragment.png,无同像素项,已导入,Pic_prop_device_fragment,仓库和控制台
 新12,装置结构图,,见原工程库,无独立图,,机背图
 新13,开关或按钮,GameAS3/skins/ui_switch.png,无同像素项,已导入,Pic_ui_switch,控制台拨杆，断电后反向且禁用
-新14,指示灯,GameAS3/skins/ui_lamp.png,无同像素项,已导入,Pic_ui_lamp,交互点呼吸灯与回路通断指示
+新14,指示灯,GameAS3/skins/ui_lamp.png,无同像素项,已导入,Pic_ui_lamp,标题、页眉和回路通断指示，物件改用轮廓微光
 新15,铁门打开,,见原工程库,无独立图,,门扇移除
 新16,挂锁,,见原工程库,无独立图,,未单独实现
 新17,研究笔记内页,,见原工程库,无独立图,,可重读笔记

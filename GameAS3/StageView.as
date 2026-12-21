@@ -4,6 +4,8 @@ package {
     import flash.geom.*;
     import flash.text.*;
     import flash.filters.ColorMatrixFilter;
+    import flash.filters.GlowFilter;
+    import flash.utils.getTimer;
     import flash.utils.getDefinitionByName;
 
     public class StageView extends MovieClip {
@@ -17,7 +19,10 @@ package {
         protected var layer:Sprite;
         protected var inputLayer:Sprite;
         protected var tip:TextField;
-        private var indicators:Array=[];
+        private var motions:Array=[];
+        private var inputAfter:int;
+        private var highlights:Array=[];
+        private var focused:DisplayObject;
         private var idleSprites:Array=[];
 
         protected function clearStage():void {
@@ -28,7 +33,10 @@ package {
             inputLayer=new Sprite();
             addChild(inputLayer);
             tip = null;
-            indicators=[];
+            motions=[];
+            inputAfter=0;
+            focused=null;
+            highlights=[];
             idleSprites=[];
         }
 
@@ -112,14 +120,49 @@ package {
         }
 
         protected function animateView(now:int):void {
-            for each(var led:Bitmap in indicators) {
-                led.alpha=0.83+0.16*Math.sin(now/330+led.x*0.01);
+            for(var i:int=motions.length-1;i>=0;i--) {
+                var m:Object=motions[i];
+                var t:Number=Math.min(1,Math.max(0,(now-m.start)/m.duration));
+                m.update(t*t*(3-2*t));
+                if(t==1) motions.splice(i,1);
             }
             for each(var pose:Object in idleSprites) {
                 var rise:int=Math.round(pose.depth*(1+Math.sin(now/650+pose.b.x))/2);
                 pose.b.y=pose.top-rise;
                 pose.b.height=pose.bottom-pose.b.y;
             }
+        }
+
+        // All motion belongs to one render. A new action drops any unfinished tween.
+        protected function tween(ms:int,update:Function,guard:int=0):void {
+            var now:int=getTimer();
+            inputAfter=Math.max(inputAfter,now+guard);
+            motions.push({start:now,duration:ms,update:update});
+            update(0);
+        }
+
+        protected function get busy():Boolean { return getTimer()<inputAfter; }
+
+        // Fade the outgoing display list, without capturing or blending VHS frames.
+        protected function dissolve(old:Sprite,ms:int,dip:Number=0):void {
+            if(!old) return;
+            old.mouseChildren=old.mouseEnabled=false;
+            var veil:Shape=new Shape();
+            if(dip>0) {
+                veil.graphics.beginFill(0x051013);
+                veil.graphics.drawRect(0,0,1280,720);
+                veil.graphics.endFill();
+            }
+            addChildAt(old,getChildIndex(inputLayer));
+            addChildAt(veil,getChildIndex(inputLayer));
+            tween(ms,function(p:Number):void {
+                old.alpha=1-p;
+                veil.alpha=dip*Math.sin(Math.PI*p);
+                if(p==1) {
+                    removeChild(old);
+                    removeChild(veil);
+                }
+            },int(ms*0.48));
         }
 
         protected function scene(id:String):void {
@@ -154,13 +197,10 @@ package {
             inputLayer.addChild(area);
             targets[id]=area;
             area.addEventListener(MouseEvent.CLICK,function(e:MouseEvent):void {
-                if (targets[id]===area) act(id);
+                if (!busy && targets[id]===area) act(id);
             });
             area.addEventListener(MouseEvent.ROLL_OVER,function(e:MouseEvent):void {
-                if (desc) {
-                    area.graphics.lineStyle(2,GOLD,0.84);
-                    area.graphics.drawCircle(w/2,h/2,18);
-                } else if (id!="look" && w<520) {
+                if (!desc && id!="look" && id!="face" && id!="shape" && w<520) {
                     area.graphics.beginFill(GOLD,0.10);
                     area.graphics.drawRect(0,0,w,h);
                     area.graphics.endFill();
@@ -172,7 +212,7 @@ package {
                 area.graphics.beginFill(0,0);
                 area.graphics.drawRect(0,0,w,h);
                 area.graphics.endFill();
-                if (tip) tip.text="";
+                if (tip && targets[id]===area) tip.text="";
             });
             return area;
         }
@@ -191,10 +231,50 @@ package {
             });
         }
 
-        protected function spot(id:String,desc:String,x:int,y:int,w:int,h:int):void {
-            var lamp:Bitmap=skin("lamp",x+w/2-12,y+h/2-12,24,24);
-            indicators.push(lamp);
-            bind(id,x,y,w,h,desc);
+        // Thin light follows the sprite alpha. Keep the original broad click targets.
+        private function rim(item:DisplayObject,active:Boolean):void {
+            var line:Boolean=item is Shape;
+            if(line) item.alpha=active?0.92:0.33;
+            item.filters=active ? [new GlowFilter(0xFFF3BC,0.98,4,4,3,2),
+                                   new GlowFilter(0xFFB347,0.81,14,14,1.8,2)]
+                                : [new GlowFilter(0xFFDE90,0.73,5,5,1.65,2)];
+        }
+
+        // In the painted backgrounds trace the lit jamb or handle, not the hit box.
+        protected function edge(points:Array):Shape {
+            var line:Shape=new Shape();
+            line.graphics.lineStyle(2,0xFFDF9A,1,true);
+            line.graphics.moveTo(points[0],points[1]);
+            for(var i:int=2;i<points.length;i+=2) line.graphics.lineTo(points[i],points[i+1]);
+            layer.addChild(line);
+            return line;
+        }
+
+        protected function clearHighlights():void {
+            for each(var item:DisplayObject in highlights) {
+                item.filters=[];
+                if(item is Shape) item.visible=false;
+            }
+            focused=null;
+            highlights=[];
+            if(tip) tip.text="";
+        }
+
+        protected function spot(id:String,desc:String,x:int,y:int,w:int,h:int,item:DisplayObject):void {
+            highlights.push(item);
+            rim(item,false);
+            var area:Sprite=bind(id,x,y,w,h,desc);
+            area.addEventListener(MouseEvent.ROLL_OVER,function(e:MouseEvent):void {
+                if(targets[id]!==area) return;
+                if(focused) rim(focused,false);
+                focused=item;
+                rim(item,true);
+            });
+            area.addEventListener(MouseEvent.ROLL_OUT,function(e:MouseEvent):void {
+                if(focused!==item) return;
+                focused=null;
+                rim(item,false);
+            });
         }
 
         protected function act(id:String):void {}

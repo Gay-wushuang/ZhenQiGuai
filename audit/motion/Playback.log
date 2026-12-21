@@ -1,0 +1,405 @@
+VIEW title - 0 1 0
+ACTION 1 4943 help
+VIEW title help 0 1 0
+ACTION 2 5775 close
+VIEW title - 0 1 0
+ACTION 3 6611 begin
+VIEW find - 0 1 0
+ACTION 4 7443 door
+VIEW find - 0 1 0
+ACTION 5 8275 hover_move
+TIP 移开纸箱
+ACTION 6 9111 move
+VIEW find - 0 1 0
+ACTION 7 9943 takeTape
+VIEW desk - 1 1 0
+ACTION 8 10775 insert
+VIEW video - 1 1 0
+ACTION 9 11611 play
+VIEW video - 1 1 0
+ACTION 10 12443 prev
+VIEW video - 1 1 0
+ACTION 11 13275 next
+VIEW video - 1 2 0
+ACTION 12 14111 visit
+VIEW store - 1 2 0
+ACTION 13 14944 ask
+VIEW store ask 1 2 0
+ACTION 14 15775 close
+VIEW store - 1 2 0
+ACTION 15 16611 board
+VIEW board - 1 2 0
+ACTION 16 17443 finish
+VIEW return - 1 2 0
+ACTION 17 18276 board
+VIEW board - 1 2 0
+ACTION 18 19111 finish
+VIEW return - 1 2 0
+ACTION 19 19943 drawer
+VIEW stow - 1 2 0
+ACTION 20 20775 WAIT
+VIEW normal - 1 2 0
+ACTION 21 21611 WAIT
+ACTION 22 22444 WAIT
+ACTION 23 23276 restart
+VIEW title - 0 1 0
+ACTION 24 24111 begin
+VIEW find - 0 1 0
+ACTION 25 24943 move
+VIEW find - 0 1 0
+ACTION 26 25776 takeTape
+VIEW desk - 1 1 0
+ACTION 27 26611 insertButton
+VIEW video - 1 1 0
+ACTION 28 27443 WAIT
+ACTION 29 28276 WAIT
+VIEW video - 1 2 0
+ACTION 30 29111 WAIT
+VIEW video - 1 3 0
+ACTION 31 29943 WAIT
+ACTION 32 30776 WAIT
+VIEW video - 1 4 0
+ACTION 33 31611 WAIT
+ACTION 34 32443 WAIT
+VIEW video - 1 5 0
+VIEW video - 1 6 0
+VIEW video - 1 7 0
+VIEW video - 1 8 0
+VIEW video - 1 9 0
+VIEW video - 1 10 0
+ACTION 35 33276 WAIT
+VIEW video - 1 11 0
+VIEW video - 1 12 0
+VIEW video - 1 13 0
+VIEW video - 1 14 0
+VIEW video - 1 5 0
+ACTION 36 34111 WAIT
+ACTION 37 34943 seek3
+VIEW video - 1 3 0
+ACTION 38 35775 face
+VIEW video - 2 3 0
+ACTION 39 36612 face
+VIEW video - 2 3 0
+ACTION 40 37443 seek12
+VIEW video - 2 12 0
+ACTION 41 38275 shape
+VIEW video - 3 12 0
+ACTION 42 39111 next
+VIEW video - 3 13 0
+ACTION 43 39944 next
+VIEW video - 3 14 0
+ACTION 44 40776 shape
+VIEW video - 4 14 0
+ACTION 45 41612 next
+VIEW video - 4 14 0
+ACTION 46 42443 visit
+VIEW store - 4 14 0
+ACTION 47 43275 rewatch
+VIEW video - 4 14 0
+ACTION 48 44111 seek14
+VIEW video - 4 14 0
+ACTION 49 44943 visit
+VIEW store - 4 14 0
+ACTION 50 45776 ask
+VIEW store ask 4 14 0
+ACTION 51 46611 askFace
+VIEW store ask 5 14 0
+ACTION 52 47443 askArm
+VIEW store ask 5 14 0
+ACTION 53 48276 askShadow
+VIEW store ask 6 14 0
+ACTION 54 49111 close
+VIEW store - 6 14 0
+ACTION 55 49944 stock
+VIEW stock - 6 14 0
+ACTION 56 50776 hover_note
+TIP 翻阅旧笔记
+ACTION 57 51611 out_note
+TIP
+ACTION 58 52443 door
+VIEW stock - 6 14 0
+ACTION 59 53276 note
+VIEW stock note 7 14 0
+ACTION 60 54111 close
+VIEW stock - 7 14 0
+ACTION 61 54943 photo
+VIEW stock photo 8 14 0
+ACTION 62 55775 close
+VIEW stock - 8 14 0
+ACTION 63 56611 ring
+VIEW stock - 9 14 0
+ACTION 64 57443 board
+VIEW board - 9 14 0
+ACTION 65 58275 read
+VIEW board note 9 14 0
+ACTION 66 59111 close
+VIEW board - 9 14 0
+ACTION 67 59943 shop
+VIEW store - 9 14 0
+ACTION 68 60776 street
+VIEW street - 9 14 0
+ACTION 69 61611 cat
+VIEW street - 9 14 0
+ACTION 70 62444 compare
+VIEW compare - 9 14 0
+ACTION 71 63276 now_tree
+VIEW compare - 9 14 0
+ACTION 72 64111 old_tree
+VIEW compare - 9 14 0
+ACTION 73 64944 now_sign
+VIEW compare - 9 14 0
+ACTION 74 65776 now_tree
+VIEW compare - 9 14 0
+ACTION 75 66611 old_sign
+VIEW compare - 9 14 0
+ACTION 76 67443 now_sign
+VIEW compare - 10 14 0
+ACTION 77 68275 street
+VIEW street - 10 14 0
+ACTION 78 69111 warn
+VIEW street - 11 14 0
+ACTION 79 69943 shop
+VIEW store - 11 14 0
+ACTION 80 70776 board
+VIEW board - 11 14 0
+ACTION 81 71611 pair_ring
+VIEW board - 11 14 0
+ACTION 82 72443 pair_photo
+VIEW board - 11 14 0
+ACTION 83 73275 pair_family
+VIEW board - 11 14 0
+ACTION 84 74111 pair_family
+VIEW board - 11 14 0
+ACTION 85 74943 pair_photo
+VIEW board - 11 14 0
+ACTION 86 75775 pair_family
+VIEW board - 12 14 0
+ACTION 87 76611 stock
+VIEW stock - 12 14 0
+ACTION 88 77443 door
+VIEW lab - 12 14 0
+ACTION 89 78275 console
+VIEW lab - 12 14 0
+ACTION 90 79111 touch
+VIEW lab - 12 14 0
+ACTION 91 79943 touch
+VIEW lab - 13 14 0
+ACTION 92 80776 stock
+VIEW stock - 13 14 0
+ACTION 93 81611 door
+VIEW lab - 13 14 0
+ACTION 94 82443 touch
+VIEW lab - 13 14 0
+ACTION 95 83276 touch
+VIEW lab - 13 14 0
+ACTION 96 84112 consoleBtn
+VIEW lab commit 13 14 0
+ACTION 97 84943 link
+VIEW panel - 13 14 0
+ACTION 98 85775 east
+VIEW panel - 13 14 1
+ACTION 99 86614 west
+VIEW panel - 13 14 2
+ACTION 100 87443 middle
+VIEW collapse - 13 14 3
+ACTION 101 88275 WAIT
+ACTION 102 89111 WAIT
+VIEW healed - 13 14 3
+ACTION 103 89943 WAIT
+ACTION 104 90776 WAIT
+ACTION 105 91611 clean
+VIEW healed restored 13 14 3
+ACTION 106 92443 WAIT
+ACTION 107 93275 WAIT
+ACTION 108 94112 outside
+VIEW true - 13 14 3
+ACTION 109 94943 WAIT
+ACTION 110 95775 restart
+VIEW title - 0 1 0
+ACTION 111 96611 begin
+VIEW find - 0 1 0
+ACTION 112 97443 move
+VIEW find - 0 1 0
+ACTION 113 98275 takeTape
+VIEW desk - 1 1 0
+ACTION 114 99111 insert
+VIEW video - 1 1 0
+ACTION 115 99943 play
+VIEW video - 1 1 0
+ACTION 116 100776 seek4
+VIEW video - 1 4 0
+ACTION 117 101611 face
+VIEW video - 2 4 0
+ACTION 118 102443 seek12
+VIEW video - 2 12 0
+ACTION 119 103276 shape
+VIEW video - 3 12 0
+ACTION 120 104111 seek14
+VIEW video - 3 14 0
+ACTION 121 104943 shape
+VIEW video - 4 14 0
+ACTION 122 105776 visit
+VIEW store - 4 14 0
+ACTION 123 106611 ask
+VIEW store ask 4 14 0
+ACTION 124 107444 askFace
+VIEW store ask 5 14 0
+ACTION 125 108276 askShadow
+VIEW store ask 6 14 0
+ACTION 126 109112 close
+VIEW store - 6 14 0
+ACTION 127 109943 stock
+VIEW stock - 6 14 0
+ACTION 128 110776 note
+VIEW stock note 7 14 0
+ACTION 129 111611 close
+VIEW stock - 7 14 0
+ACTION 130 112443 photo
+VIEW stock photo 8 14 0
+ACTION 131 113275 close
+VIEW stock - 8 14 0
+ACTION 132 114111 ring
+VIEW stock - 9 14 0
+ACTION 133 114943 shop
+VIEW store - 9 14 0
+ACTION 134 115775 street
+VIEW street - 9 14 0
+ACTION 135 116611 compare
+VIEW compare - 9 14 0
+ACTION 136 117443 old_tree
+VIEW compare - 9 14 0
+ACTION 137 118275 now_tree
+VIEW compare - 9 14 0
+ACTION 138 119111 old_sign
+VIEW compare - 9 14 0
+ACTION 139 119943 now_sign
+VIEW compare - 10 14 0
+ACTION 140 120775 street
+VIEW street - 10 14 0
+ACTION 141 121611 warn
+VIEW street - 11 14 0
+ACTION 142 122443 shop
+VIEW store - 11 14 0
+ACTION 143 123276 board
+VIEW board - 11 14 0
+ACTION 144 124111 pair_family
+VIEW board - 11 14 0
+ACTION 145 124943 pair_photo
+VIEW board - 12 14 0
+ACTION 146 125775 stock
+VIEW stock - 12 14 0
+ACTION 147 126611 door
+VIEW lab - 12 14 0
+ACTION 148 127443 touch
+VIEW lab - 12 14 0
+ACTION 149 128275 touch
+VIEW lab - 13 14 0
+ACTION 150 129111 console
+VIEW lab commit 13 14 0
+ACTION 151 129943 link
+VIEW panel - 13 14 0
+ACTION 152 130775 west
+VIEW fog - 13 14 0
+ACTION 153 131611 WAIT
+ACTION 154 132442 coat
+VIEW black - 13 14 0
+ACTION 155 133275 WAIT
+VIEW bad - 13 14 0
+ACTION 156 134111 WAIT
+ACTION 157 134943 WAIT
+ACTION 158 135776 restart
+VIEW title - 0 1 0
+ACTION 159 136612 begin
+VIEW find - 0 1 0
+ACTION 160 137443 move
+VIEW find - 0 1 0
+ACTION 161 138276 takeTape
+VIEW desk - 1 1 0
+ACTION 162 139111 insert
+VIEW video - 1 1 0
+ACTION 163 139943 play
+VIEW video - 1 1 0
+ACTION 164 140775 seek4
+VIEW video - 1 4 0
+ACTION 165 141611 face
+VIEW video - 2 4 0
+ACTION 166 142443 seek12
+VIEW video - 2 12 0
+ACTION 167 143276 shape
+VIEW video - 3 12 0
+ACTION 168 144111 seek14
+VIEW video - 3 14 0
+ACTION 169 144943 shape
+VIEW video - 4 14 0
+ACTION 170 145775 visit
+VIEW store - 4 14 0
+ACTION 171 146611 ask
+VIEW store ask 4 14 0
+ACTION 172 147443 askFace
+VIEW store ask 5 14 0
+ACTION 173 148275 askShadow
+VIEW store ask 6 14 0
+ACTION 174 149111 close
+VIEW store - 6 14 0
+ACTION 175 149944 stock
+VIEW stock - 6 14 0
+ACTION 176 150776 note
+VIEW stock note 7 14 0
+ACTION 177 151611 close
+VIEW stock - 7 14 0
+ACTION 178 152443 photo
+VIEW stock photo 8 14 0
+ACTION 179 153275 close
+VIEW stock - 8 14 0
+ACTION 180 154111 ring
+VIEW stock - 9 14 0
+ACTION 181 154944 shop
+VIEW store - 9 14 0
+ACTION 182 155775 street
+VIEW street - 9 14 0
+ACTION 183 156611 compare
+VIEW compare - 9 14 0
+ACTION 184 157444 old_tree
+VIEW compare - 9 14 0
+ACTION 185 158275 now_tree
+VIEW compare - 9 14 0
+ACTION 186 159112 old_sign
+VIEW compare - 9 14 0
+ACTION 187 159943 now_sign
+VIEW compare - 10 14 0
+ACTION 188 160775 street
+VIEW street - 10 14 0
+ACTION 189 161611 warn
+VIEW street - 11 14 0
+ACTION 190 162444 shop
+VIEW store - 11 14 0
+ACTION 191 163275 board
+VIEW board - 11 14 0
+ACTION 192 164111 pair_family
+VIEW board - 11 14 0
+ACTION 193 164943 pair_photo
+VIEW board - 12 14 0
+ACTION 194 165776 stock
+VIEW stock - 12 14 0
+ACTION 195 166611 door
+VIEW lab - 12 14 0
+ACTION 196 167443 touch
+VIEW lab - 12 14 0
+ACTION 197 168275 touch
+VIEW lab - 13 14 0
+ACTION 198 169111 console
+VIEW lab commit 13 14 0
+ACTION 199 169943 link
+VIEW panel - 13 14 0
+ACTION 200 170775 TIMEOUT
+VIEW panel - 13 14 1
+VIEW panel - 13 14 2
+VIEW fog - 13 14 2
+ACTION 201 217819 coat
+VIEW black - 13 14 2
+ACTION 202 218651 WAIT
+VIEW bad - 13 14 2
+ACTION 203 219487 WAIT
+ACTION 204 220319 WAIT
+FINISH 221151
+VIEW title - 0 1 0

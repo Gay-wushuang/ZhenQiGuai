@@ -1,5 +1,7 @@
 # 《帧奇怪》夜班录像 · 界面与反馈复测
 
+> 本页记录 5d1a12c 版。后续的物件微光、转场与新录像见[动效验收](动效验收.md)。
+
 2026-12-21 · Windows · Adobe Animate 2024 · AS3 · 1280 × 720 · 24 fps
 
 打开 [NightShiftV2.fla](../GameAS3/NightShiftV2.fla)，保留同目录两个 AS 文件，按 Ctrl+Enter 测试影片。[操作与三条路线](../GameAS3/玩法说明.md)包含剧透。[正式版标题](ui_screens/production.png)来自文档类 Investigation，正式版[编译结果](UI编译.log)为 0 错误、0 警告。
