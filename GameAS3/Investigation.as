@@ -23,6 +23,11 @@ package {
         private var reelLabel:TextField;
         private var replayStart:int;
         private var contact:Boolean=false;
+        private var worried:Boolean=false;
+        private var doubleImage:Bitmap;
+        private var doubleOrigin:Number;
+        private var coreGlow:Shape;
+        private var meowPhase:Number=0;
         private var progress:int=0;
         private var deadline:int=0;
         private var clockText:TextField;
@@ -95,6 +100,12 @@ package {
 
         private function tick(e:Event):void {
             var now:int=getTimer();
+            animateView(now);
+            if(doubleImage) {
+                doubleImage.alpha=0.28+Math.sin(now/80)*0.17;
+                doubleImage.x=doubleOrigin+Math.round(4*Math.sin(now/85));
+            }
+            if(coreGlow) coreGlow.alpha=0.77+0.22*Math.cos(now/300);
             if (playing && now>=nextFrameTime) {
                 if (frameNo==14) {
                     playing=false;
@@ -134,19 +145,33 @@ package {
         private function sound(kind:String):void {
             if(channel) channel.stop();
             soundKind=kind;
+            meowPhase=0;
             noise=new Sound();
             noise.addEventListener(SampleDataEvent.SAMPLE_DATA,samples);
             channel=noise.play();
         }
         private function samples(e:SampleDataEvent):void {
-            if (e.position>=57344) return;
+            var limit:int=(soundKind=="key" || soundKind=="relay")?8192:57344;
+            if(e.position>=limit) return;
             for(var i:int=0;i<4096;i++) {
                 var t:Number=(e.position+i)/44100;
                 var p:Number=t%0.57;
                 var v:Number;
+                var hiss:Number=Math.random()-0.5;
                 if(soundKind=="cat") {
-                    v=p<0.42 && t<1.14 ? Math.sin(6.283*(460*p+112*Math.sin(5*p)))*Math.sin(p*7.48)*0.09 : 0;
-                } else v=(Math.random()-0.5)*Math.max(0,1-t)*0.18;
+                    var pitch:Number=460+240*Math.sin(8*p)-190*p+(t<0.57?60:0);
+                    meowPhase+=6.283185*pitch/44100;
+                    var voice:Number=Math.sin(meowPhase)+0.37*Math.sin(2*meowPhase)+0.18*Math.sin(3*meowPhase);
+                    v=p<0.43 && t<1.14 ? voice*Math.sin(p*7.30)*0.084 : 0;
+                } else if(soundKind=="static") {
+                    v=hiss*Math.max(0,1-t)*0.14;
+                } else if(soundKind=="spool") {
+                    v=0.08*hiss*Math.exp(-5*t)+0.052*Math.sin(6.283*(90*t+210*t*t))*Math.exp(-6*t);
+                } else {
+                    var f:Number=soundKind=="relay"?170:660;
+                    v=(hiss*0.21+0.095*Math.sin(6.283*f*t))*Math.exp(-48*t);
+                    if(soundKind=="relay" && t>0.069) v+=hiss*0.24*Math.exp(-56*(t-0.069));
+                }
                 e.data.writeFloat(v);
                 e.data.writeFloat(v);
             }
@@ -154,7 +179,7 @@ package {
 
         private function header(title:String):void {
             shade(0,0,1280,115,Math.PI/2,0.93);
-            rect(39,28,4,23,GOLD);
+            skin("lamp",29,30,18,18);
             label(title,55,20,720,21,PAPER,true);
             label("调查记录   "+keyClues,930,24,165,16,MINT,false,"right");
             button("help","操作说明",1114,16,130);
@@ -175,6 +200,8 @@ package {
             clearStage();
             clockText=null;
             father=null;
+            doubleImage=null;
+            coreGlow=null;
             fog=null;
             switch(room) {
                 case "title": opening(); break;
@@ -195,13 +222,13 @@ package {
 
         private function opening():void {
             scene("store_exterior_night");
-            place("char_cat_sleeping",503,555,45,true);
+            idle(place("char_cat_sleeping",503,555,45,true));
             shade(0,0,880,720,0,0.96);
             shade(0,430,1280,290,-Math.PI/2,0.84);
-            rect(78,137,45,4,GOLD);
-            label("夜 班 录 像     /     01",76,158,510,19,MINT,true);
-            label("帧奇怪",66,184,610,116,PAPER,true);
-            label("别在第 14 帧停太久。",78,360,560,28);
+            skin("lamp",78,144,21,21);
+            label("夜 班 录 像     /     01",109,139,510,19,MINT,true);
+            photo("ui_logo",68,187,477);
+            label("别在第 14 帧停太久。",78,359,560,28);
             button("begin","开始调查     ›",80,482,204,true,55);
             button("help","操作说明",300,482,150,false,55);
             label("最后十帧    /    THE LAST TEN FRAMES",78,643,740,16,FAINT);
@@ -209,7 +236,7 @@ package {
         private function warehouse():void {
             scene("warehouse");
             if(!evidence.proof) place("prop_locked_door",610,531,333);
-            place("char_protagonist_idle",267,605,322,true);
+            idle(place("char_protagonist_idle",267,605,322,true));
             var first:Boolean=room=="find";
             if(first && moved) {
                 place("tape",757,564,52,true);
@@ -256,7 +283,8 @@ package {
         }
         private function video():void {
             rect(0,0,1280,720,0x071519);
-            rect(27,70,963,543,0x466166);
+            skin("panel",11,54,997,576);
+            skin("panel",1006,68,263,554);
             var n:int=frameNo;
             var x:int=29;
             var y:int=72;
@@ -287,23 +315,23 @@ package {
                 if(n>=12) bind("shape",605,n==14?230:284,120,n==14?286:229);
             }
             header("第一夜   /   录像带片尾");
-            label("取证记录",1015,92,225,24,PAPER,true);
+            label("取证记录",1030,92,225,24,PAPER,true);
             var clues:Array=[["face","戴眼镜的男人"],["arm","画面右侧的长臂"],["shadow","非人的轮廓"]];
             for(var i:int=0;i<clues.length;i++) {
                 var ok:Boolean=evidence[clues[i][0]];
-                label(ok?"✓   "+clues[i][1]:"—   尚未辨认",1015,153+i*42,233,18,ok?MINT:FAINT);
+                label(ok?"✓   "+clues[i][1]:"—   尚未辨认",1030,153+i*42,222,18,ok?MINT:FAINT);
             }
             if(evidence.shadow && n==14 && !playing) {
                 place("char_shadow_entity",1126,537,106);
             }
-            label(hint || (playing?"片尾只有十四帧。":"暂停时可点画面取证。\n看看店门口的人和右侧卷帘门。"),1015,316,222,18,PAPER,false,"left",207);
-            button("visit","去店里问阿宁",1016,552,231,true);
+            label(hint || (playing?"片尾只有十四帧。":"暂停时可点画面取证。\n看看店门口的人和右侧卷帘门。"),1030,301,215,18,PAPER,false,"left",207);
+            button("visit","去店里问阿宁",1028,551,218,true);
             button("prev","‹  上一帧",29,641,117);
             button("play",playing?"暂停":"播放",157,641,112,true);
             button("next","下一帧  ›",280,641,117);
             for(i=1;i<=14;i++) {
                 var px:int=419+(i-1)*44;
-                rect(px,642,39,44,i==n?GOLD:0x1B373B);
+                keycap(px,642,40,44,i==n);
                 label(String(i),px,651,39,16,i==n?INK:PAPER,true,"center");
                 bind("seek"+i,px,641,39,46);
             }
@@ -318,8 +346,8 @@ package {
         }
         private function shop():void {
             scene("store_interior");
-            place("char_protagonist_idle",456,612,356,true);
-            place("char_aning_smile",982,580,358);
+            idle(place("char_protagonist_idle",456,612,356,true));
+            idle(place("char_aning_smile",982,580,358));
             photo("store_counter_foreground");
             spot("ask","向阿宁出示证据",929,218,106,182);
             spot("stock","进仓库",554,215,141,305);
@@ -329,11 +357,11 @@ package {
         }
         private function street():void {
             scene("store_exterior_night");
-            place("char_cat_sleeping",388,555,37,true);
-            place("char_protagonist_idle",546,603,252,true);
+            idle(place("char_cat_sleeping",388,555,37,true));
+            idle(place("char_protagonist_idle",546,603,252,true));
             spot("cat","看看门口的橘猫",341,503,91,57);
             if(evidence.match && !evidence.warning) {
-                place("char_blackcoat",1044,537,217,true);
+                idle(place("char_blackcoat",1044,537,217,true));
                 spot("warn","转身看跟着你的人",990,311,108,232);
             }
             header("第二夜   /   店外");
@@ -348,6 +376,7 @@ package {
             var anchors:Array=[["tree",161,285],["sign",466,104],["bridge",513,185]];
             for(var side:int=0;side<2;side++) {
                 var x:int=35+620*side;
+                skin("panel",x-14,144,618,363);
                 photo(side?"scene_river_now":"scene_river_vlog",x,159,590);
                 for each(var a:Array in anchors) {
                     var px:int=x+a[1]*590/640;
@@ -367,29 +396,30 @@ package {
         }
         private function board():void {
             scene("home_desk");
-            rect(0,0,1280,720,INK,0.83);
+            rect(0,0,1280,720,INK,0.46);
+            skin("book",26,66,1228,538);
             header("调查手记   /   夜间整理");
-            label("已确认的事实",58,102,530,28,GOLD,true);
+            label("已确认的事实",88,121,490,26,0x753B25,true);
             var count:int=0;
             for each(var row:Array in RECORDS) {
                 if(!evidence[row[0]]) continue;
-                var x:int=58+(count%2)*260;
-                var y:int=173+int(count/2)*54;
+                var x:int=86+(count%2)*252;
+                var y:int=176+int(count/2)*50;
                 var chosen:Boolean=selected==row[0];
-                rect(x,y,241,43,chosen?0x6B4C2D:0x1B383C,0.95);
+                if(chosen) rect(x,y,240,41,0xC87734,0.48);
                 if(ready()&&!evidence.proof) bind("pair_"+row[0],x,y,241,43);
-                label("✓   "+row[1],x+12,y+6,222,17,MINT);
+                label((chosen?"●   ":"✓   ")+row[1],x+8,y+5,228,19,chosen?0x872D1C:0x183838,true);
                 count++;
             }
-            rect(615,96,2,455,0x466365);
-            label("谁留下了录像带？",669,104,549,28,PAPER,true);
-            label(nextLead(),669,165,521,21,PAPER,false,"left",175);
-            if(evidence.note) button("read","重读笔记",670,352,151);
-            if(evidence.photo) button("seePhoto","查看旧照",840,352,151);
+
+            label("谁留下了录像带？",701,121,482,26,0x753B25,true);
+            label(nextLead(),701,179,460,20,INK,false,"left",175);
+            if(evidence.note) button("read","重读笔记",707,351,164);
+            if(evidence.photo) button("seePhoto","查看旧照",884,351,164);
             if(ready()&&!evidence.proof) {
-                label(selected?"已选一项，再选一项与它互证。":"在左侧选两条能证明父子关系的记录。",668,449,532,18,MINT,true);
+                label(selected?"已选一项，再选一项与它互证。":"在左侧选两条能证明父子关系的记录。",704,433,476,18,0x713620,true);
             }
-            if(evidence.proof) button("stock","回仓库开门",670,436,220,true);
+            if(evidence.proof) button("stock","回仓库开门",707,433,220,true);
             footer("整理完证据，可以回店继续询问。",evidence.proof?
                 [["shop","回到店里",145]]:[["finish","结束假期",135],["shop","继续调查",148]]);
         }
@@ -410,10 +440,12 @@ package {
 
         private function chenyu(normal:Boolean):void {
             var boy:Bitmap=place("char_chenyu_normal",normal && room!="healed"?593:473,566,288,true);
+            if(normal) idle(boy);
             if(!normal) {
                 boy.transform.colorTransform=new ColorTransform(0.63,0.89,1.13,1,0,6,9);
                 var echo:Bitmap=place("char_chenyu_normal",484,563,288);
-                echo.alpha=0.33;
+                doubleImage=echo;
+                doubleOrigin=echo.x;
                 echo.transform.colorTransform=new ColorTransform(0.5,1.3,1.2,0.36);
                 for(var i:int=0;i<4;i++) rect(426,309+i*13,98,3,0x77CBC4,0.57);
             }
@@ -429,10 +461,14 @@ package {
                 light.graphics.beginGradientFill("radial",[GOLD,GOLD],[0.56,0],[0,255],mat);
                 light.graphics.drawCircle(679,305,106);
                 layer.addChild(light);
+                coreGlow=light;
             }
             chenyu(contact||off);
-            place("char_protagonist_flashlight",291,618,303,true);
-            if(room!="healed") father=place("char_scholar_distorted",931,612,395,true);
+            idle(place("char_protagonist_flashlight",291,618,303,true));
+            if(room!="healed") {
+                father=place("char_scholar_distorted",931,612,395,true);
+                if(room=="lab") idle(father,4);
+            }
             if(room=="lab") {
                 header("第三夜   /   地下室");
                 spot("touch",contact?"请陈屿松手":"让陈屿握住机壳",contact?535:423,289,95,277);
@@ -453,27 +489,35 @@ package {
             rect(x+58,y+253,377,3,FAINT);
             for(var i:int=0;i<3;i++) {
                 var xx:int=x+175*i;
-                rect(xx,y+218,145,72,0x21424A);
+                skin("panel",xx,y+218,145,72);
                 label(names[i],xx,y+237,145,21,PAPER,true,"center");
             }
             label("面板从正面操作，字母与背面一致。",x,y+316,576,17,FAINT);
         }
         private function controls():void {
             scene("basement_device");
-            rect(0,0,1280,720,INK,0.89);
-            label("紧急停机   /   正面控制台",60,49,795,27,PAPER,true);
-            clockText=label("",1010,40,194,38,GOLD,true,"right");
+            rect(0,0,1280,720,INK,0.57);
+            skin("panel",19,18,1242,681);
+            label("紧急停机   /   正面控制台",64,68,795,27,PAPER,true);
+            clockText=label("",1010,57,194,38,GOLD,true,"right");
             diagram(62,165);
-            rect(636,158,2,360,0x436567);
-            place("prop_device_fragment",917,269,102);
-            label("铜环已接回    ·    断开 "+progress+" / 3",684,308,511,22,MINT,true,"center");
+            skin("panel",643,116,558,462);
+            place("prop_device_fragment",923,266,99);
+            label("铜环已接回    ·    断开 "+progress+" / 3",669,294,511,22,MINT,true,"center");
             var ids:Array=["west","middle","east"];
             for(var i:int=0;i<3;i++) {
                 var disabled:Boolean=ORDER.indexOf(ids[i])<progress;
-                var x:int=700+165*i;
+                var x:int=685+165*i;
                 var title:String=["A","C","B"][i];
-                if(disabled) label(title+"   已断",x,412,146,18,FAINT,true,"center");
-                else button(ids[i],title,x,395,146,true,74);
+                var lever:Bitmap=skin("switch",x+19,367,106,117);
+                var bulb:Bitmap=skin("lamp",x+26,507,20,20);
+                if(disabled) {
+                    lever.scaleY=-lever.scaleY;
+                    lever.y+=117;
+                    lever.alpha=0.54;
+                    bulb.alpha=0.24;
+                } else bind(ids[i],x,359,144,181);
+                label(title+(disabled?" 已断":" 接通"),x+50,500,96,18,disabled?FAINT:GOLD,true);
             }
             label("铜环正迅速发热。误切或超时都会失去控制。",61,610,1100,20,GOLD);
         }
@@ -506,8 +550,7 @@ package {
             targets={};
             inputLayer.removeChildren();
             rect(0,0,1280,720,0x000B0E,0.65);
-            rect(218,98,844,518,0x10262B);
-            rect(218,98,844,4,GOLD);
+            skin("panel",198,86,884,548);
             button("close","返回    ×",904,122,125);
             switch(page) {
                 case "help":
@@ -516,7 +559,7 @@ package {
                     break;
                 case "ask":
                     label("阿宁",268,147,600,30,GOLD,true);
-                    place("char_aning_smile",934,569,335);
+                    idle(place(worried?"ui_aning":"char_aning_smile",908,579,373),3);
                     label(hint||"你昨晚翻出来的那卷带子？\n给我看看，你拍到了什么？",270,219,541,21,PAPER,false,"left",154);
                     if(evidence.face) button("askFace","出示    戴眼镜的男人",271,389,302);
                     if(evidence.arm) button("askArm","出示    伸进画面的手",271,452,302);
@@ -550,6 +593,9 @@ package {
         }
 
         override protected function act(id:String):void {
+            if(id=="insert" || id=="insertButton" || id=="play") sound("spool");
+            else if(id=="link" || ORDER.indexOf(id)>=0) sound("relay");
+            else sound("key");
             if(id=="close") {
                 if(page=="ask") hint="";
                 if(pausedByHelp) { playing=true;nextFrameTime=getTimer()+500;pausedByHelp=false; }
@@ -608,13 +654,15 @@ package {
                     break;
                 case "look": say("这里看不出异常。可以点人物或逐帧比较右侧的卷帘门。");break;
                 case "visit": case "shop": go("store");break;
-                case "ask": hint="";modal("ask");break;
+                case "ask": worried=false;hint="";modal("ask");break;
                 case "askFace":
+                    worried=true;
                     gain("family");
                     say("“是店长陈屿的父亲。他以前总在河边拍东西。家里的事……陈叔不让我提。”");
                     break;
-                case "askArm": say("“光看这只手我也说不准。带子停在最后的时候，你看清了吗？”");break;
+                case "askArm": worried=true;say("“光看这只手我也说不准。带子停在最后的时候，你看清了吗？”");break;
                 case "askShadow":
+                    worried=true;
                     gain("rumour");
                     say("“陈叔最近一句话总说两遍。可他只要去地下室待一会儿，就又好了。别告诉他我跟你说了。”");
                     break;

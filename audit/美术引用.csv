@@ -4,7 +4,7 @@
 原03,主角手电姿势,art/01_characters/char_protagonist_flashlight.png,无同像素项,已导入,Pic_char_protagonist_flashlight,地下室
 原04,主角雾中背影,art/01_characters/char_protagonist_back_fog.png,无同像素项,已导入,Pic_char_protagonist_back_fog,雾街背影
 原05,阿宁微笑,art/01_characters/char_aning_smile.png,无同像素项,已导入,Pic_char_aning_smile,柜台和出示证据
-原06,阿宁回避,,见原工程库,无独立图,,未单独实现
+原06,阿宁回避,GameAS3/skins/ui_aning.png,无同像素项,已导入,Pic_ui_aning,正脸或黑影问询时低头回避
 原07,阿宁惊讶,,见原工程库,无独立图,,未单独实现
 原08,陈屿接触装置时正常,art/01_characters/char_chenyu_normal.png,无同像素项,已导入,Pic_char_chenyu_normal,陈屿接触及异化重影
 原09,陈屿恢复清醒,,见原工程库,无独立图,,恢复后离开机器
@@ -26,7 +26,7 @@
 原25,灰雾街道,art/02_scenes/scene_fog_world.png,无同像素项,已导入,Pic_scene_fog_world,灰雾世界
 原26,深夜书桌,art/02_scenes/scene_home_desk.png,无同像素项,已导入,Pic_scene_home_desk,书桌和手记
 原27,空白线索墙,,见原工程库,无独立图,,调查手记
-原28,无标签录像带,,见原工程库,无独立图,,沿用原 FLA 磁带
+原28,无标签录像带,GameAS3/props/tape.png,无同像素项,已导入,Pic_tape,仓库捡带、播放与收纳
 原29,旧研究笔记,art/03_props/prop_old_note.png,无同像素项,已导入,Pic_prop_old_note,仓库拾取
 原30,父子旧照,art/03_props/prop_photo_father_son.png,无同像素项,已导入,Pic_prop_photo_father_son,仓库及重看
 原31,旧收音机,,见原工程库,无独立图,,暂缓或取消
@@ -59,17 +59,17 @@
 新10,雾中店门近景,,见原工程库,无独立图,,街景取衣
 新11,断裂铜环残件,art/03_props/prop_device_fragment.png,无同像素项,已导入,Pic_prop_device_fragment,仓库和控制台
 新12,装置结构图,,见原工程库,无独立图,,机背图
-新13,开关或按钮,,见原工程库,无独立图,,开关及已断状态
-新14,指示灯,,见原工程库,无独立图,,未单独实现
+新13,开关或按钮,GameAS3/skins/ui_switch.png,无同像素项,已导入,Pic_ui_switch,控制台拨杆，断电后反向且禁用
+新14,指示灯,GameAS3/skins/ui_lamp.png,无同像素项,已导入,Pic_ui_lamp,交互点呼吸灯与回路通断指示
 新15,铁门打开,,见原工程库,无独立图,,门扇移除
 新16,挂锁,,见原工程库,无独立图,,未单独实现
 新17,研究笔记内页,,见原工程库,无独立图,,可重读笔记
 新18,录像机外壳,,见原工程库,无独立图,,暂缓或取消
 新19,路牌或树木对照照,,见原工程库,无独立图,,双时段对照
-新20,纸箱前景,,见原工程库,无独立图,,原 FLA 纸箱
+新20,纸箱前景,GameAS3/props/carton.png,无同像素项,已导入,Pic_carton,仓库可移动纸箱
 新21,正常录像母版,,见原工程库,无独立图,,日间场景合成
 新22,逐帧播放时间轴,,见原工程库,无独立图,,逐帧播放
-新23,标题及开始按钮,,见原工程库,无独立图,,标题开始
+新23,标题及开始按钮,GameAS3/skins/ui_logo.png,无同像素项,已导入,Pic_ui_logo,标题字标
 新24,对话框与姓名栏,,见原工程库,无独立图,,问询窗口
 新25,对话选项,,见原工程库,无独立图,,出示证据
 新26,录像窗口,,见原工程库,无独立图,,独立录像页
@@ -92,8 +92,6 @@
 新43,主角卷入装置,,见原工程库,无独立图,,未单独实现
 新44,黑场转场,,见原工程库,无独立图,,取衣黑场
 辅助,柜台遮挡,art/02_scenes/store_counter_foreground.png,无同像素项,已导入,Pic_store_counter_foreground,柜台前景
-沿用,录像带,GameAS3/props/tape.png,原版已用,已导入,Pic_tape,仓库与道具
-沿用,纸箱,GameAS3/props/carton.png,原版已用,已导入,Pic_carton,仓库与道具
 基准,char_aning_smile,art\00_style_guide\char_aning_smile.png,无同像素项,使用适配版,,按原01/05/18/19引用
 基准,char_protagonist_idle,art\00_style_guide\char_protagonist_idle.png,无同像素项,使用适配版,,按原01/05/18/19引用
 基准,scene_store_exterior_night,art\00_style_guide\scene_store_exterior_night.png,无同像素项,使用适配版,,按原01/05/18/19引用
@@ -104,3 +102,6 @@
 参考,street_encounter,art\07_previews\street_encounter.png,无同像素项,未导入,,装配对照
 参考,vhs_anomaly,art\07_previews\vhs_anomaly.png,无同像素项,未导入,,装配对照
 参考,warehouse_investigation,art\07_previews\warehouse_investigation.png,无同像素项,未导入,,装配对照
+辅助,录像机、对话及机房金属面板,GameAS3/skins/ui_panel.png,无同像素项,已导入,Pic_ui_panel,录像机、对话及机房金属面板
+辅助,按钮和逐帧键帽,GameAS3/skins/ui_key.png,无同像素项,已导入,Pic_ui_key,按钮和逐帧键帽
+辅助,调查手记底图,GameAS3/skins/ui_book.png,无同像素项,已导入,Pic_ui_book,调查手记底图

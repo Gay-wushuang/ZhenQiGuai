@@ -1,9 +1,9 @@
 // Run in Animate from this folder. Use a fresh filename when an FLA already exists.
 var folder = fl.scriptURI.replace(/[^\/]+$/, "");
 var artRoot = folder.replace(/GameAS3\/$/, "") + "art/";
-var output = folder + "NightShift.fla";
+var output = folder + "NightShiftV2.fla";
 if (FLfile.exists(output)) {
-    throw new Error("NightShift.fla exists. Move your edited file before rebuilding.");
+    throw new Error("NightShiftV2.fla exists. Move your edited file before rebuilding.");
 }
 var doc = fl.createDocument();
 doc.width = 1280;
@@ -13,9 +13,9 @@ doc.backgroundColor = "#0B191C";
 var timeline = doc.getTimeline();
 timeline.layers[0].name = "AS3 · Investigation";
 var lib = doc.library;
-var folders = ["01_characters", "02_scenes", "03_props", "04_vhs", "props"];
+var folders = ["01_characters", "02_scenes", "03_props", "04_vhs", "props", "skins"];
 for (var i=0; i<folders.length; i++) {
-    var dir = (folders[i] == "props" ? folder : artRoot) + folders[i] + "/";
+    var dir = (folders[i] == "props" || folders[i] == "skins" ? folder : artRoot) + folders[i] + "/";
     var files = FLfile.listFolder(dir + "*.png", "files");
     for (var j=0; j<files.length; j++) {
         doc.importFile(dir + files[j], true);

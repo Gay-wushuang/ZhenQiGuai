@@ -1,0 +1,34 @@
+﻿VIEW title - 0 1 0
+ACTION 1 1401 hover
+BUTTON hover [object Graphics] 482
+ACTION 2 1772 down
+BUTTON down [object Graphics] 484
+ACTION 3 2148 out
+BUTTON out [object Graphics] 482
+ACTION 4 2524 help
+VIEW title help 0 1 0
+ACTION 5 2900 k27
+VIEW title - 0 1 0
+ACTION 6 3272 begin
+VIEW find - 0 1 0
+ACTION 7 3648 move
+VIEW find - 0 1 0
+ACTION 8 4024 takeTape
+VIEW desk - 1 1 0
+ACTION 9 4400 insert
+VIEW video - 1 1 0
+VIEW video - 1 1 0
+ACTION 10 4772 k32
+VIEW video - 1 1 0
+ACTION 11 5148 k39
+VIEW video - 1 2 0
+ACTION 12 5524 k37
+VIEW video - 1 1 0
+ACTION 13 5900 help
+VIEW video help 1 1 0
+ACTION 14 6272 k39
+ACTION 15 6648 k27
+VIEW video - 1 1 0
+ACTION 16 7024 k39
+VIEW video - 1 2 0
+FINISH 7400

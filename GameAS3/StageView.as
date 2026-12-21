@@ -3,6 +3,7 @@ package {
     import flash.events.MouseEvent;
     import flash.geom.*;
     import flash.text.*;
+    import flash.filters.ColorMatrixFilter;
     import flash.utils.getDefinitionByName;
 
     public class StageView extends MovieClip {
@@ -16,6 +17,8 @@ package {
         protected var layer:Sprite;
         protected var inputLayer:Sprite;
         protected var tip:TextField;
+        private var indicators:Array=[];
+        private var idleSprites:Array=[];
 
         protected function clearStage():void {
             removeChildren();
@@ -25,6 +28,8 @@ package {
             inputLayer=new Sprite();
             addChild(inputLayer);
             tip = null;
+            indicators=[];
+            idleSprites=[];
         }
 
         protected function rect(x:Number,y:Number,w:Number,h:Number,c:uint=INK,a:Number=1):Shape {
@@ -83,6 +88,40 @@ package {
             return b;
         }
 
+        protected function skin(key:String,x:int,y:int,w:int,h:int):Bitmap {
+            var b:Bitmap=photo("ui_"+key,x,y,w);
+            b.height=h;
+            return b;
+        }
+
+        protected function keycap(x:int,y:int,w:int,h:int,brass:Boolean):Bitmap {
+            var b:Bitmap=skin("key",x,y,w,h);
+            if (!brass) {
+                b.filters=[new ColorMatrixFilter([
+                    0.09,0.12,0.04,0,-14,
+                    0.12,0.29,0.12,0,-4,
+                    0.16,0.25,0.18,0,-1,
+                    0,0,0,1,0
+                ])];
+            }
+            return b;
+        }
+
+        protected function idle(sprite:Bitmap,amount:Number=2):void {
+            idleSprites.push({b:sprite,top:sprite.y,bottom:sprite.y+sprite.height,depth:amount});
+        }
+
+        protected function animateView(now:int):void {
+            for each(var led:Bitmap in indicators) {
+                led.alpha=0.83+0.16*Math.sin(now/330+led.x*0.01);
+            }
+            for each(var pose:Object in idleSprites) {
+                var rise:int=Math.round(pose.depth*(1+Math.sin(now/650+pose.b.x))/2);
+                pose.b.y=pose.top-rise;
+                pose.b.height=pose.bottom-pose.b.y;
+            }
+        }
+
         protected function scene(id:String):void {
             photo("scene_"+id);
         }
@@ -118,9 +157,14 @@ package {
                 if (targets[id]===area) act(id);
             });
             area.addEventListener(MouseEvent.ROLL_OVER,function(e:MouseEvent):void {
-                area.graphics.beginFill(GOLD,0.12);
-                area.graphics.drawRect(0,0,w,h);
-                area.graphics.endFill();
+                if (desc) {
+                    area.graphics.lineStyle(2,GOLD,0.84);
+                    area.graphics.drawCircle(w/2,h/2,18);
+                } else if (id!="look" && w<520) {
+                    area.graphics.beginFill(GOLD,0.10);
+                    area.graphics.drawRect(0,0,w,h);
+                    area.graphics.endFill();
+                }
                 if (tip && desc) tip.text=desc;
             });
             area.addEventListener(MouseEvent.ROLL_OUT,function(e:MouseEvent):void {
@@ -134,23 +178,22 @@ package {
         }
 
         protected function button(id:String,title:String,x:int,y:int,w:int,primary:Boolean=false,h:int=46):void {
-            rect(x,y,w,h,primary?GOLD:0x132C31,0.98);
-            rect(x,y+h-2,w,2,primary?0xC47840:0x50757A);
-            label(title,x,y+(h-30)/2-1,w,18,primary?INK:PAPER,primary,"center");
-            bind(id,x,y,w,h);
+            var face:Bitmap=keycap(x,y,w,h,primary);
+            var caption:TextField=label(title,x,y+(h-30)/2-2,w,17,primary?INK:PAPER,true,"center");
+            var target:Sprite=bind(id,x,y,w,h);
+            target.addEventListener(MouseEvent.MOUSE_DOWN,function(e:MouseEvent):void {
+                face.y=y+2;
+                caption.y+=2;
+            });
+            target.addEventListener(MouseEvent.ROLL_OUT,function(e:MouseEvent):void {
+                face.y=y;
+                caption.y=y+(h-30)/2-2;
+            });
         }
 
         protected function spot(id:String,desc:String,x:int,y:int,w:int,h:int):void {
-            var ring:Shape=new Shape();
-            ring.graphics.lineStyle(2,GOLD);
-            ring.graphics.beginFill(INK,0.83);
-            ring.graphics.drawCircle(0,0,10);
-            ring.graphics.endFill();
-            ring.graphics.beginFill(GOLD);
-            ring.graphics.drawCircle(0,0,3);
-            ring.x=x+w/2;
-            ring.y=y+h/2;
-            layer.addChild(ring);
+            var lamp:Bitmap=skin("lamp",x+w/2-12,y+h/2-12,24,24);
+            indicators.push(lamp);
             bind(id,x,y,w,h,desc);
         }
 

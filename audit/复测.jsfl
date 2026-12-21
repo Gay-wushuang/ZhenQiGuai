@@ -6,7 +6,7 @@ if (!FLfile.createFolder(temp)) throw new Error("Cannot make test directory");
 function copyFile(from, to) {
     if (!FLfile.copy(from, temp + to)) throw new Error(from);
 }
-copyFile(source+"NightShift.fla", "Review.fla");
+copyFile(source+"NightShiftV2.fla", "Review.fla");
 copyFile(source+"StageView.as", "StageView.as");
 copyFile(source+"Investigation.as", "Investigation.as");
 copyFile(dir+"Playback.as", "Playback.as");

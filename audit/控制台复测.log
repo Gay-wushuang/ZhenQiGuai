@@ -1,0 +1,87 @@
+﻿VIEW title - 0 1 0
+ACTION 1 4437 begin
+VIEW find - 0 1 0
+ACTION 2 4769 move
+VIEW find - 0 1 0
+ACTION 3 5104 takeTape
+VIEW desk - 1 1 0
+ACTION 4 5436 insert
+VIEW video - 1 1 0
+VIEW video - 1 1 0
+ACTION 5 5768 play
+VIEW video - 1 1 0
+ACTION 6 6104 seek4
+VIEW video - 1 4 0
+ACTION 7 6436 face
+VIEW video - 2 4 0
+ACTION 8 6768 seek12
+VIEW video - 2 12 0
+ACTION 9 7104 shape
+VIEW video - 3 12 0
+ACTION 10 7436 seek14
+VIEW video - 3 14 0
+ACTION 11 7768 shape
+VIEW video - 4 14 0
+ACTION 12 8104 visit
+VIEW store - 4 14 0
+ACTION 13 8437 ask
+VIEW store ask 4 14 0
+ACTION 14 8768 askFace
+VIEW store ask 5 14 0
+ACTION 15 9104 askShadow
+VIEW store ask 6 14 0
+ACTION 16 9436 close
+VIEW store - 6 14 0
+ACTION 17 9768 stock
+VIEW stock - 6 14 0
+ACTION 18 10104 note
+VIEW stock note 7 14 0
+ACTION 19 10436 close
+VIEW stock - 7 14 0
+ACTION 20 10768 photo
+VIEW stock photo 8 14 0
+ACTION 21 11104 close
+VIEW stock - 8 14 0
+ACTION 22 11436 ring
+VIEW stock - 9 14 0
+ACTION 23 11768 shop
+VIEW store - 9 14 0
+ACTION 24 12104 street
+VIEW street - 9 14 0
+ACTION 25 12436 compare
+VIEW compare - 9 14 0
+ACTION 26 12769 old_tree
+VIEW compare - 9 14 0
+ACTION 27 13104 now_tree
+VIEW compare - 9 14 0
+ACTION 28 13436 old_sign
+VIEW compare - 9 14 0
+ACTION 29 13768 now_sign
+VIEW compare - 10 14 0
+ACTION 30 14104 street
+VIEW street - 10 14 0
+ACTION 31 14437 warn
+VIEW street - 11 14 0
+ACTION 32 14768 shop
+VIEW store - 11 14 0
+ACTION 33 15104 board
+VIEW board - 11 14 0
+ACTION 34 15436 pair_family
+VIEW board - 11 14 0
+ACTION 35 15768 pair_photo
+VIEW board - 12 14 0
+ACTION 36 16104 stock
+VIEW stock - 12 14 0
+ACTION 37 16436 door
+VIEW lab - 12 14 0
+ACTION 38 16768 touch
+VIEW lab - 12 14 0
+ACTION 39 17104 touch
+VIEW lab - 13 14 0
+ACTION 40 17436 console
+VIEW lab commit 13 14 0
+ACTION 41 17768 link
+VIEW panel - 13 14 0
+ACTION 42 18104 east
+VIEW panel - 13 14 1
+FINISH 18436
