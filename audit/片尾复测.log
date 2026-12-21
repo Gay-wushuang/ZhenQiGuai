@@ -1,0 +1,104 @@
+﻿VIEW title - 0 1 0
+ACTION 1 4435 begin
+VIEW find - 0 1 0
+ACTION 2 4766 move
+VIEW find - 0 1 0
+ACTION 3 5102 takeTape
+VIEW desk - 1 1 0
+ACTION 4 5434 insert
+VIEW video - 1 1 0
+VIEW video - 1 1 0
+ACTION 5 5766 play
+VIEW video - 1 1 0
+ACTION 6 6102 seek4
+VIEW video - 1 4 0
+ACTION 7 6434 face
+VIEW video - 2 4 0
+ACTION 8 6766 seek12
+VIEW video - 2 12 0
+ACTION 9 7102 shape
+VIEW video - 3 12 0
+ACTION 10 7434 seek14
+VIEW video - 3 14 0
+ACTION 11 7767 shape
+VIEW video - 4 14 0
+ACTION 12 8102 visit
+VIEW store - 4 14 0
+ACTION 13 8434 ask
+VIEW store ask 4 14 0
+ACTION 14 8766 askFace
+VIEW store ask 5 14 0
+ACTION 15 9102 askShadow
+VIEW store ask 6 14 0
+ACTION 16 9434 close
+VIEW store - 6 14 0
+ACTION 17 9766 stock
+VIEW stock - 6 14 0
+ACTION 18 10102 note
+VIEW stock note 7 14 0
+ACTION 19 10434 close
+VIEW stock - 7 14 0
+ACTION 20 10766 photo
+VIEW stock photo 8 14 0
+ACTION 21 11102 close
+VIEW stock - 8 14 0
+ACTION 22 11434 ring
+VIEW stock - 9 14 0
+ACTION 23 11766 shop
+VIEW store - 9 14 0
+ACTION 24 12103 street
+VIEW street - 9 14 0
+ACTION 25 12434 compare
+VIEW compare - 9 14 0
+ACTION 26 12766 old_tree
+VIEW compare - 9 14 0
+ACTION 27 13102 now_tree
+VIEW compare - 9 14 0
+ACTION 28 13434 old_sign
+VIEW compare - 9 14 0
+ACTION 29 13766 now_sign
+VIEW compare - 10 14 0
+ACTION 30 14102 street
+VIEW street - 10 14 0
+ACTION 31 14434 warn
+VIEW street - 11 14 0
+ACTION 32 14766 shop
+VIEW store - 11 14 0
+ACTION 33 15102 board
+VIEW board - 11 14 0
+ACTION 34 15434 pair_family
+VIEW board - 11 14 0
+ACTION 35 15766 pair_photo
+VIEW board - 12 14 0
+ACTION 36 16102 stock
+VIEW stock - 12 14 0
+ACTION 37 16434 door
+VIEW lab - 12 14 0
+ACTION 38 16767 touch
+VIEW lab - 12 14 0
+ACTION 39 17103 touch
+VIEW lab - 13 14 0
+ACTION 40 17435 console
+VIEW lab commit 13 14 0
+ACTION 41 17767 link
+VIEW panel - 13 14 0
+ACTION 42 18103 east
+VIEW panel - 13 14 1
+ACTION 43 18435 west
+VIEW panel - 13 14 2
+ACTION 44 18767 middle
+VIEW collapse - 13 14 3
+ACTION 45 19103 WAIT
+ACTION 46 19435 WAIT
+ACTION 47 19767 WAIT
+ACTION 48 20103 WAIT
+ACTION 49 20435 WAIT
+ACTION 50 20767 WAIT
+VIEW healed - 13 14 3
+ACTION 51 21104 WAIT
+ACTION 52 21434 WAIT
+ACTION 53 21766 WAIT
+ACTION 54 22103 WAIT
+ACTION 55 22434 clean
+VIEW healed restored 13 14 3
+FINISH 22767
